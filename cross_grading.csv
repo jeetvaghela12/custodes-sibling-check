@@ -1,0 +1,705 @@
+﻿workbook,answer_from,graded_by,same_prompt,accepted,changed_cells_ok,unchanged_cells_ok
+debugging-01,debugging-01_01,debugging-01_01,True,True,26/26,8542/8542
+debugging-01,debugging-01_03,debugging-01_01,False,False,6/26,8542/8542
+debugging-01,debugging-01_05,debugging-01_01,True,False,6/26,8542/8542
+debugging-01,debugging-01_06,debugging-01_01,True,True,26/26,8542/8542
+debugging-01,debugging-01_07,debugging-01_01,True,False,6/26,8542/8542
+debugging-01,debugging-01_08,debugging-01_01,True,False,6/26,8542/8542
+debugging-01,debugging-01_09,debugging-01_01,True,False,11/26,8280/8542
+debugging-01,debugging-01_10,debugging-01_01,True,True,26/26,8542/8542
+debugging-01,ORIGINAL ANSWER,debugging-01_01,,False,6/26,8477/8542
+debugging-01,debugging-01_01,debugging-01_03,False,False,1124/1144,7424/7424
+debugging-01,debugging-01_03,debugging-01_03,True,True,1144/1144,7424/7424
+debugging-01,debugging-01_05,debugging-01_03,False,True,1144/1144,7424/7424
+debugging-01,debugging-01_06,debugging-01_03,False,False,1124/1144,7424/7424
+debugging-01,debugging-01_07,debugging-01_03,False,True,1144/1144,7424/7424
+debugging-01,debugging-01_08,debugging-01_03,False,True,1144/1144,7424/7424
+debugging-01,debugging-01_09,debugging-01_03,False,False,1035/1144,7245/7424
+debugging-01,debugging-01_10,debugging-01_03,False,False,1124/1144,7424/7424
+debugging-01,ORIGINAL ANSWER,debugging-01_03,,False,1115/1144,7388/7424
+debugging-01,debugging-01_01,debugging-01_05,True,False,11/11,8637/8657
+debugging-01,debugging-01_03,debugging-01_05,False,True,11/11,8657/8657
+debugging-01,debugging-01_05,debugging-01_05,True,True,11/11,8657/8657
+debugging-01,debugging-01_06,debugging-01_05,True,False,11/11,8637/8657
+debugging-01,debugging-01_07,debugging-01_05,True,True,11/11,8657/8657
+debugging-01,debugging-01_08,debugging-01_05,True,True,11/11,8657/8657
+debugging-01,debugging-01_09,debugging-01_05,True,False,11/11,8369/8657
+debugging-01,debugging-01_10,debugging-01_05,True,False,11/11,8637/8657
+debugging-01,ORIGINAL ANSWER,debugging-01_05,,False,11/11,8592/8657
+debugging-01,debugging-01_01,debugging-01_06,True,True,177/177,8351/8351
+debugging-01,debugging-01_03,debugging-01_06,False,False,157/177,8351/8351
+debugging-01,debugging-01_05,debugging-01_06,True,False,157/177,8351/8351
+debugging-01,debugging-01_06,debugging-01_06,True,True,177/177,8351/8351
+debugging-01,debugging-01_07,debugging-01_06,True,False,157/177,8351/8351
+debugging-01,debugging-01_08,debugging-01_06,True,False,157/177,8351/8351
+debugging-01,debugging-01_09,debugging-01_06,True,False,86/177,8179/8351
+debugging-01,debugging-01_10,debugging-01_06,True,True,177/177,8351/8351
+debugging-01,ORIGINAL ANSWER,debugging-01_06,,False,146/177,8297/8351
+debugging-01,debugging-01_01,debugging-01_07,True,True,391/391,8144/8144
+debugging-01,debugging-01_03,debugging-01_07,False,True,391/391,8144/8144
+debugging-01,debugging-01_05,debugging-01_07,True,True,391/391,8144/8144
+debugging-01,debugging-01_06,debugging-01_07,True,True,391/391,8144/8144
+debugging-01,debugging-01_07,debugging-01_07,True,True,391/391,8144/8144
+debugging-01,debugging-01_08,debugging-01_07,True,True,391/391,8144/8144
+debugging-01,debugging-01_09,debugging-01_07,True,False,281/391,7986/8144
+debugging-01,debugging-01_10,debugging-01_07,True,True,391/391,8144/8144
+debugging-01,ORIGINAL ANSWER,debugging-01_07,,False,326/391,8144/8144
+debugging-01,debugging-01_01,debugging-01_08,True,False,916/916,7732/7752
+debugging-01,debugging-01_03,debugging-01_08,False,True,916/916,7752/7752
+debugging-01,debugging-01_05,debugging-01_08,True,True,916/916,7752/7752
+debugging-01,debugging-01_06,debugging-01_08,True,False,916/916,7732/7752
+debugging-01,debugging-01_07,debugging-01_08,True,True,916/916,7752/7752
+debugging-01,debugging-01_08,debugging-01_08,True,True,916/916,7752/7752
+debugging-01,debugging-01_09,debugging-01_08,True,False,754/916,7626/7752
+debugging-01,debugging-01_10,debugging-01_08,True,False,916/916,7732/7752
+debugging-01,ORIGINAL ANSWER,debugging-01_08,,False,856/916,7747/7752
+debugging-01,debugging-01_01,debugging-01_09,True,False,84/273,8195/8283
+debugging-01,debugging-01_03,debugging-01_09,False,False,75/273,8195/8283
+debugging-01,debugging-01_05,debugging-01_09,True,False,75/273,8195/8283
+debugging-01,debugging-01_06,debugging-01_09,True,False,84/273,8195/8283
+debugging-01,debugging-01_07,debugging-01_09,True,False,75/273,8195/8283
+debugging-01,debugging-01_08,debugging-01_09,True,False,75/273,8195/8283
+debugging-01,debugging-01_09,debugging-01_09,True,True,273/273,8283/8283
+debugging-01,debugging-01_10,debugging-01_09,True,False,84/273,8195/8283
+debugging-01,ORIGINAL ANSWER,debugging-01_09,,False,23/273,8195/8283
+debugging-01,debugging-01_01,debugging-01_10,True,True,371/371,8197/8197
+debugging-01,debugging-01_03,debugging-01_10,False,False,351/371,8197/8197
+debugging-01,debugging-01_05,debugging-01_10,True,False,351/371,8197/8197
+debugging-01,debugging-01_06,debugging-01_10,True,True,371/371,8197/8197
+debugging-01,debugging-01_07,debugging-01_10,True,False,351/371,8197/8197
+debugging-01,debugging-01_08,debugging-01_10,True,False,351/371,8197/8197
+debugging-01,debugging-01_09,debugging-01_10,True,False,222/371,8069/8197
+debugging-01,debugging-01_10,debugging-01_10,True,True,371/371,8197/8197
+debugging-01,ORIGINAL ANSWER,debugging-01_10,,False,339/371,8144/8197
+debugging-02,debugging-02_01,debugging-02_01,True,True,24/24,6319/6319
+debugging-02,debugging-02_03,debugging-02_01,False,False,6/24,6315/6319
+debugging-02,debugging-02_05,debugging-02_01,True,True,24/24,6319/6319
+debugging-02,debugging-02_06,debugging-02_01,True,True,24/24,6315/6319
+debugging-02,debugging-02_07,debugging-02_01,True,False,6/24,6313/6319
+debugging-02,debugging-02_08,debugging-02_01,True,False,24/24,6302/6319
+debugging-02,debugging-02_09,debugging-02_01,True,True,24/24,6319/6319
+debugging-02,debugging-02_10,debugging-02_01,True,True,24/24,6315/6319
+debugging-02,ORIGINAL ANSWER,debugging-02_01,,True,24/24,6319/6319
+debugging-02,debugging-02_01,debugging-02_03,False,False,254/276,6142/6164
+debugging-02,debugging-02_03,debugging-02_03,True,True,276/276,6164/6164
+debugging-02,debugging-02_05,debugging-02_03,False,False,254/276,6142/6164
+debugging-02,debugging-02_06,debugging-02_03,False,False,258/276,6142/6164
+debugging-02,debugging-02_07,debugging-02_03,False,False,273/276,6140/6164
+debugging-02,debugging-02_08,debugging-02_03,False,False,255/276,6127/6164
+debugging-02,debugging-02_09,debugging-02_03,False,False,254/276,6144/6164
+debugging-02,debugging-02_10,debugging-02_03,False,False,258/276,6144/6164
+debugging-02,ORIGINAL ANSWER,debugging-02_03,,False,254/276,6142/6164
+debugging-02,debugging-02_01,debugging-02_05,True,True,4/4,6414/6414
+debugging-02,debugging-02_03,debugging-02_05,False,False,4/4,6392/6414
+debugging-02,debugging-02_05,debugging-02_05,True,True,4/4,6414/6414
+debugging-02,debugging-02_06,debugging-02_05,True,True,4/4,6410/6414
+debugging-02,debugging-02_07,debugging-02_05,True,False,4/4,6390/6414
+debugging-02,debugging-02_08,debugging-02_05,True,False,4/4,6397/6414
+debugging-02,debugging-02_09,debugging-02_05,True,True,4/4,6414/6414
+debugging-02,debugging-02_10,debugging-02_05,True,True,4/4,6410/6414
+debugging-02,ORIGINAL ANSWER,debugging-02_05,,True,4/4,6414/6414
+debugging-02,debugging-02_01,debugging-02_06,True,False,51/55,6261/6261
+debugging-02,debugging-02_03,debugging-02_06,False,True,55/55,6261/6261
+debugging-02,debugging-02_05,debugging-02_06,True,False,51/55,6261/6261
+debugging-02,debugging-02_06,debugging-02_06,True,True,55/55,6261/6261
+debugging-02,debugging-02_07,debugging-02_06,True,False,52/55,6257/6261
+debugging-02,debugging-02_08,debugging-02_06,True,False,52/55,6246/6261
+debugging-02,debugging-02_09,debugging-02_06,True,False,51/55,6261/6261
+debugging-02,debugging-02_10,debugging-02_06,True,True,55/55,6261/6261
+debugging-02,ORIGINAL ANSWER,debugging-02_06,,False,51/55,6261/6261
+debugging-02,debugging-02_01,debugging-02_07,True,False,37/45,6303/6319
+debugging-02,debugging-02_03,debugging-02_07,False,False,40/45,6317/6319
+debugging-02,debugging-02_05,debugging-02_07,True,False,37/45,6303/6319
+debugging-02,debugging-02_06,debugging-02_07,True,False,38/45,6301/6319
+debugging-02,debugging-02_07,debugging-02_07,True,True,45/45,6319/6319
+debugging-02,debugging-02_08,debugging-02_07,True,False,39/45,6289/6319
+debugging-02,debugging-02_09,debugging-02_07,True,False,37/45,6303/6319
+debugging-02,debugging-02_10,debugging-02_07,True,False,38/45,6301/6319
+debugging-02,ORIGINAL ANSWER,debugging-02_07,,False,37/45,6303/6319
+debugging-02,debugging-02_01,debugging-02_08,True,False,145/162,6181/6181
+debugging-02,debugging-02_03,debugging-02_08,False,False,128/162,6179/6181
+debugging-02,debugging-02_05,debugging-02_08,True,False,145/162,6181/6181
+debugging-02,debugging-02_06,debugging-02_08,True,False,146/162,6179/6181
+debugging-02,debugging-02_07,debugging-02_08,True,False,129/162,6178/6181
+debugging-02,debugging-02_08,debugging-02_08,True,True,162/162,6181/6181
+debugging-02,debugging-02_09,debugging-02_08,True,False,145/162,6181/6181
+debugging-02,debugging-02_10,debugging-02_08,True,False,146/162,6179/6181
+debugging-02,ORIGINAL ANSWER,debugging-02_08,,False,145/162,6181/6181
+debugging-02,debugging-02_01,debugging-02_09,True,True,56/56,6263/6263
+debugging-02,debugging-02_03,debugging-02_09,False,True,56/56,6259/6263
+debugging-02,debugging-02_05,debugging-02_09,True,True,56/56,6263/6263
+debugging-02,debugging-02_06,debugging-02_09,True,True,56/56,6259/6263
+debugging-02,debugging-02_07,debugging-02_09,True,True,56/56,6257/6263
+debugging-02,debugging-02_08,debugging-02_09,True,False,56/56,6246/6263
+debugging-02,debugging-02_09,debugging-02_09,True,True,56/56,6263/6263
+debugging-02,debugging-02_10,debugging-02_09,True,True,56/56,6259/6263
+debugging-02,ORIGINAL ANSWER,debugging-02_09,,True,56/56,6263/6263
+debugging-02,debugging-02_01,debugging-02_10,True,False,190/214,6226/6226
+debugging-02,debugging-02_03,debugging-02_10,False,False,176/214,6226/6226
+debugging-02,debugging-02_05,debugging-02_10,True,False,190/214,6226/6226
+debugging-02,debugging-02_06,debugging-02_10,True,False,194/214,6226/6226
+debugging-02,debugging-02_07,debugging-02_10,True,False,193/214,6222/6226
+debugging-02,debugging-02_08,debugging-02_10,True,False,191/214,6211/6226
+debugging-02,debugging-02_09,debugging-02_10,True,False,210/214,6226/6226
+debugging-02,debugging-02_10,debugging-02_10,True,True,214/214,6226/6226
+debugging-02,ORIGINAL ANSWER,debugging-02_10,,False,190/214,6226/6226
+debugging-03,debugging-03_01,debugging-03_01,True,True,32/32,4392/4392
+debugging-03,debugging-03_03,debugging-03_01,False,True,32/32,4392/4392
+debugging-03,debugging-03_05,debugging-03_01,True,True,32/32,4392/4392
+debugging-03,debugging-03_06,debugging-03_01,True,False,30/32,4349/4392
+debugging-03,debugging-03_07,debugging-03_01,True,True,32/32,4392/4392
+debugging-03,debugging-03_08,debugging-03_01,True,True,32/32,4392/4392
+debugging-03,debugging-03_09,debugging-03_01,True,False,30/32,4349/4392
+debugging-03,debugging-03_10,debugging-03_01,True,False,30/32,4349/4392
+debugging-03,ORIGINAL ANSWER,debugging-03_01,,True,32/32,4392/4392
+debugging-03,debugging-03_01,debugging-03_03,False,True,554/554,3903/3903
+debugging-03,debugging-03_03,debugging-03_03,True,True,554/554,3903/3903
+debugging-03,debugging-03_05,debugging-03_03,False,False,548/554,3902/3903
+debugging-03,debugging-03_06,debugging-03_03,False,False,492/554,3902/3903
+debugging-03,debugging-03_07,debugging-03_03,False,False,548/554,3903/3903
+debugging-03,debugging-03_08,debugging-03_03,False,False,548/554,3902/3903
+debugging-03,debugging-03_09,debugging-03_03,False,False,497/554,3902/3903
+debugging-03,debugging-03_10,debugging-03_03,False,False,496/554,3902/3903
+debugging-03,ORIGINAL ANSWER,debugging-03_03,,True,554/554,3903/3903
+debugging-03,debugging-03_01,debugging-03_05,True,False,95/102,4355/4355
+debugging-03,debugging-03_03,debugging-03_05,False,False,95/102,4355/4355
+debugging-03,debugging-03_05,debugging-03_05,True,True,102/102,4355/4355
+debugging-03,debugging-03_06,debugging-03_05,True,False,43/102,4354/4355
+debugging-03,debugging-03_07,debugging-03_05,True,False,101/102,4355/4355
+debugging-03,debugging-03_08,debugging-03_05,True,True,102/102,4355/4355
+debugging-03,debugging-03_09,debugging-03_05,True,False,38/102,4354/4355
+debugging-03,debugging-03_10,debugging-03_05,True,False,39/102,4354/4355
+debugging-03,ORIGINAL ANSWER,debugging-03_05,,False,95/102,4355/4355
+debugging-03,debugging-03_01,debugging-03_06,True,False,69/119,4316/4316
+debugging-03,debugging-03_03,debugging-03_06,False,False,69/119,4316/4316
+debugging-03,debugging-03_05,debugging-03_06,True,False,74/119,4314/4316
+debugging-03,debugging-03_06,debugging-03_06,True,True,119/119,4316/4316
+debugging-03,debugging-03_07,debugging-03_06,True,False,74/119,4315/4316
+debugging-03,debugging-03_08,debugging-03_06,True,False,74/119,4314/4316
+debugging-03,debugging-03_09,debugging-03_06,True,False,114/119,4316/4316
+debugging-03,debugging-03_10,debugging-03_06,True,False,114/119,4315/4316
+debugging-03,ORIGINAL ANSWER,debugging-03_06,,False,69/119,4316/4316
+debugging-03,debugging-03_01,debugging-03_07,True,False,142/148,4308/4308
+debugging-03,debugging-03_03,debugging-03_07,False,False,142/148,4308/4308
+debugging-03,debugging-03_05,debugging-03_07,True,True,148/148,4307/4308
+debugging-03,debugging-03_06,debugging-03_07,True,False,89/148,4308/4308
+debugging-03,debugging-03_07,debugging-03_07,True,True,148/148,4308/4308
+debugging-03,debugging-03_08,debugging-03_07,True,True,148/148,4307/4308
+debugging-03,debugging-03_09,debugging-03_07,True,False,84/148,4308/4308
+debugging-03,debugging-03_10,debugging-03_07,True,False,85/148,4308/4308
+debugging-03,ORIGINAL ANSWER,debugging-03_07,,False,142/148,4308/4308
+debugging-03,debugging-03_01,debugging-03_08,True,False,73/80,4316/4316
+debugging-03,debugging-03_03,debugging-03_08,False,False,73/80,4316/4316
+debugging-03,debugging-03_05,debugging-03_08,True,True,80/80,4316/4316
+debugging-03,debugging-03_06,debugging-03_08,True,False,33/80,4316/4316
+debugging-03,debugging-03_07,debugging-03_08,True,False,79/80,4316/4316
+debugging-03,debugging-03_08,debugging-03_08,True,True,80/80,4316/4316
+debugging-03,debugging-03_09,debugging-03_08,True,False,28/80,4316/4316
+debugging-03,debugging-03_10,debugging-03_08,True,False,29/80,4316/4316
+debugging-03,ORIGINAL ANSWER,debugging-03_08,,False,73/80,4316/4316
+debugging-03,debugging-03_01,debugging-03_09,True,False,13/58,4377/4377
+debugging-03,debugging-03_03,debugging-03_09,False,False,13/58,4377/4377
+debugging-03,debugging-03_05,debugging-03_09,True,False,13/58,4370/4377
+debugging-03,debugging-03_06,debugging-03_09,True,True,58/58,4372/4377
+debugging-03,debugging-03_07,debugging-03_09,True,False,13/58,4371/4377
+debugging-03,debugging-03_08,debugging-03_09,True,False,13/58,4370/4377
+debugging-03,debugging-03_09,debugging-03_09,True,True,58/58,4377/4377
+debugging-03,debugging-03_10,debugging-03_09,True,True,58/58,4376/4377
+debugging-03,ORIGINAL ANSWER,debugging-03_09,,False,13/58,4377/4377
+debugging-03,debugging-03_01,debugging-03_10,True,False,76/134,4322/4323
+debugging-03,debugging-03_03,debugging-03_10,False,False,76/134,4322/4323
+debugging-03,debugging-03_05,debugging-03_10,True,False,77/134,4316/4323
+debugging-03,debugging-03_06,debugging-03_10,True,False,133/134,4318/4323
+debugging-03,debugging-03_07,debugging-03_10,True,False,77/134,4317/4323
+debugging-03,debugging-03_08,debugging-03_10,True,False,77/134,4316/4323
+debugging-03,debugging-03_09,debugging-03_10,True,False,133/134,4323/4323
+debugging-03,debugging-03_10,debugging-03_10,True,True,134/134,4323/4323
+debugging-03,ORIGINAL ANSWER,debugging-03_10,,False,76/134,4322/4323
+debugging-04,debugging-04_01,debugging-04_01,True,True,196/196,5311/5311
+debugging-04,debugging-04_03,debugging-04_01,False,False,192/196,5306/5311
+debugging-04,debugging-04_05,debugging-04_01,True,False,138/196,5283/5311
+debugging-04,debugging-04_06,debugging-04_01,True,False,168/196,5297/5311
+debugging-04,debugging-04_07,debugging-04_01,True,False,189/196,5305/5311
+debugging-04,debugging-04_08,debugging-04_01,True,True,196/196,5304/5311
+debugging-04,debugging-04_09,debugging-04_01,True,False,188/196,5292/5311
+debugging-04,debugging-04_10,debugging-04_01,True,False,148/196,5299/5311
+debugging-04,ORIGINAL ANSWER,debugging-04_01,,False,4/196,5311/5311
+debugging-04,debugging-04_01,debugging-04_03,False,False,343/348,5098/5102
+debugging-04,debugging-04_03,debugging-04_03,True,True,348/348,5102/5102
+debugging-04,debugging-04_05,debugging-04_03,False,False,305/348,5050/5102
+debugging-04,debugging-04_06,debugging-04_03,False,False,339/348,5071/5102
+debugging-04,debugging-04_07,debugging-04_03,False,True,348/348,5098/5102
+debugging-04,debugging-04_08,debugging-04_03,False,True,348/348,5095/5102
+debugging-04,debugging-04_09,debugging-04_03,False,False,342/348,5081/5102
+debugging-04,debugging-04_10,debugging-04_03,False,False,324/348,5067/5102
+debugging-04,ORIGINAL ANSWER,debugging-04_03,,False,236/348,5019/5102
+debugging-04,debugging-04_01,debugging-04_05,True,False,168/252,5255/5257
+debugging-04,debugging-04_03,debugging-04_05,False,False,164/252,5250/5257
+debugging-04,debugging-04_05,debugging-04_05,True,True,252/252,5257/5257
+debugging-04,debugging-04_06,debugging-04_05,True,False,164/252,5247/5257
+debugging-04,debugging-04_07,debugging-04_05,True,False,164/252,5249/5257
+debugging-04,debugging-04_08,debugging-04_05,True,False,168/252,5247/5257
+debugging-04,debugging-04_09,debugging-04_05,True,False,185/252,5249/5257
+debugging-04,debugging-04_10,debugging-04_05,True,False,215/252,5250/5257
+debugging-04,ORIGINAL ANSWER,debugging-04_05,,False,40/252,5253/5257
+debugging-04,debugging-04_01,debugging-04_06,True,False,218/260,5192/5192
+debugging-04,debugging-04_03,debugging-04_06,False,False,222/260,5190/5192
+debugging-04,debugging-04_05,debugging-04_06,True,False,184/260,5170/5192
+debugging-04,debugging-04_06,debugging-04_06,True,True,260/260,5192/5192
+debugging-04,debugging-04_07,debugging-04_06,True,False,226/260,5190/5192
+debugging-04,debugging-04_08,debugging-04_06,True,False,223/260,5189/5192
+debugging-04,debugging-04_09,debugging-04_06,True,False,223/260,5183/5192
+debugging-04,debugging-04_10,debugging-04_06,True,False,192/260,5184/5192
+debugging-04,ORIGINAL ANSWER,debugging-04_06,,False,69/260,5174/5192
+debugging-04,debugging-04_01,debugging-04_07,True,False,340/353,5151/5151
+debugging-04,debugging-04_03,debugging-04_07,False,False,349/353,5151/5151
+debugging-04,debugging-04_05,debugging-04_07,True,False,281/353,5127/5151
+debugging-04,debugging-04_06,debugging-04_07,True,False,325/353,5143/5151
+debugging-04,debugging-04_07,debugging-04_07,True,True,353/353,5151/5151
+debugging-04,debugging-04_08,debugging-04_07,True,False,345/353,5148/5151
+debugging-04,debugging-04_09,debugging-04_07,True,False,333/353,5140/5151
+debugging-04,debugging-04_10,debugging-04_07,True,False,297/353,5147/5151
+debugging-04,ORIGINAL ANSWER,debugging-04_07,,False,157/353,5151/5151
+debugging-04,debugging-04_01,debugging-04_08,True,False,348/356,5149/5149
+debugging-04,debugging-04_03,debugging-04_08,False,False,350/356,5148/5149
+debugging-04,debugging-04_05,debugging-04_08,True,False,268/356,5143/5149
+debugging-04,debugging-04_06,debugging-04_08,True,False,325/356,5140/5149
+debugging-04,debugging-04_07,debugging-04_08,True,False,347/356,5147/5149
+debugging-04,debugging-04_08,debugging-04_08,True,True,356/356,5149/5149
+debugging-04,debugging-04_09,debugging-04_08,True,False,338/356,5143/5149
+debugging-04,debugging-04_10,debugging-04_08,True,False,298/356,5149/5149
+debugging-04,ORIGINAL ANSWER,debugging-04_08,,False,160/356,5145/5149
+debugging-04,debugging-04_01,debugging-04_09,True,False,204/225,5277/5277
+debugging-04,debugging-04_03,debugging-04_09,False,False,206/225,5276/5277
+debugging-04,debugging-04_05,debugging-04_09,True,False,171/225,5263/5277
+debugging-04,debugging-04_06,debugging-04_09,True,False,189/225,5274/5277
+debugging-04,debugging-04_07,debugging-04_09,True,False,203/225,5275/5277
+debugging-04,debugging-04_08,debugging-04_09,True,False,210/225,5275/5277
+debugging-04,debugging-04_09,debugging-04_09,True,True,225/225,5277/5277
+debugging-04,debugging-04_10,debugging-04_09,True,False,167/225,5273/5277
+debugging-04,ORIGINAL ANSWER,debugging-04_09,,False,21/225,5276/5277
+debugging-04,debugging-04_01,debugging-04_10,True,False,230/290,5219/5219
+debugging-04,debugging-04_03,debugging-04_10,False,False,233/290,5217/5219
+debugging-04,debugging-04_05,debugging-04_10,True,False,264/290,5201/5219
+debugging-04,debugging-04_06,debugging-04_10,True,False,223/290,5210/5219
+debugging-04,debugging-04_07,debugging-04_10,True,False,233/290,5216/5219
+debugging-04,debugging-04_08,debugging-04_10,True,False,235/290,5216/5219
+debugging-04,debugging-04_09,debugging-04_10,True,False,233/290,5208/5219
+debugging-04,debugging-04_10,debugging-04_10,True,True,290/290,5219/5219
+debugging-04,ORIGINAL ANSWER,debugging-04_10,,False,92/290,5217/5219
+debugging-05,debugging-05_01,debugging-05_01,True,True,565/565,9390/9390
+debugging-05,debugging-05_03,debugging-05_01,False,True,565/565,9390/9390
+debugging-05,debugging-05_05,debugging-05_01,True,True,565/565,9390/9390
+debugging-05,debugging-05_06,debugging-05_01,True,True,565/565,9390/9390
+debugging-05,debugging-05_07,debugging-05_01,True,True,565/565,9390/9390
+debugging-05,debugging-05_08,debugging-05_01,True,True,565/565,9390/9390
+debugging-05,debugging-05_09,debugging-05_01,False,True,565/565,9389/9390
+debugging-05,debugging-05_10,debugging-05_01,True,True,565/565,9390/9390
+debugging-05,ORIGINAL ANSWER,debugging-05_01,,False,543/565,9389/9390
+debugging-05,debugging-05_01,debugging-05_03,False,True,349/349,9606/9606
+debugging-05,debugging-05_03,debugging-05_03,True,True,349/349,9606/9606
+debugging-05,debugging-05_05,debugging-05_03,False,True,349/349,9606/9606
+debugging-05,debugging-05_06,debugging-05_03,False,True,349/349,9606/9606
+debugging-05,debugging-05_07,debugging-05_03,False,True,349/349,9606/9606
+debugging-05,debugging-05_08,debugging-05_03,False,True,349/349,9606/9606
+debugging-05,debugging-05_09,debugging-05_03,False,True,349/349,9605/9606
+debugging-05,debugging-05_10,debugging-05_03,False,True,349/349,9606/9606
+debugging-05,ORIGINAL ANSWER,debugging-05_03,,False,339/349,9593/9606
+debugging-05,debugging-05_01,debugging-05_05,True,True,422/422,9533/9533
+debugging-05,debugging-05_03,debugging-05_05,False,True,422/422,9533/9533
+debugging-05,debugging-05_05,debugging-05_05,True,True,422/422,9533/9533
+debugging-05,debugging-05_06,debugging-05_05,True,True,422/422,9533/9533
+debugging-05,debugging-05_07,debugging-05_05,True,True,422/422,9533/9533
+debugging-05,debugging-05_08,debugging-05_05,True,True,422/422,9533/9533
+debugging-05,debugging-05_09,debugging-05_05,False,True,422/422,9532/9533
+debugging-05,debugging-05_10,debugging-05_05,True,True,422/422,9533/9533
+debugging-05,ORIGINAL ANSWER,debugging-05_05,,False,399/422,9533/9533
+debugging-05,debugging-05_01,debugging-05_06,True,True,253/253,9702/9702
+debugging-05,debugging-05_03,debugging-05_06,False,True,253/253,9702/9702
+debugging-05,debugging-05_05,debugging-05_06,True,True,253/253,9702/9702
+debugging-05,debugging-05_06,debugging-05_06,True,True,253/253,9702/9702
+debugging-05,debugging-05_07,debugging-05_06,True,True,253/253,9702/9702
+debugging-05,debugging-05_08,debugging-05_06,True,True,253/253,9702/9702
+debugging-05,debugging-05_09,debugging-05_06,False,True,253/253,9701/9702
+debugging-05,debugging-05_10,debugging-05_06,True,True,253/253,9702/9702
+debugging-05,ORIGINAL ANSWER,debugging-05_06,,False,230/253,9702/9702
+debugging-05,debugging-05_01,debugging-05_07,True,True,182/182,9773/9773
+debugging-05,debugging-05_03,debugging-05_07,False,True,182/182,9773/9773
+debugging-05,debugging-05_05,debugging-05_07,True,True,182/182,9773/9773
+debugging-05,debugging-05_06,debugging-05_07,True,True,182/182,9773/9773
+debugging-05,debugging-05_07,debugging-05_07,True,True,182/182,9773/9773
+debugging-05,debugging-05_08,debugging-05_07,True,True,182/182,9773/9773
+debugging-05,debugging-05_09,debugging-05_07,False,True,182/182,9772/9773
+debugging-05,debugging-05_10,debugging-05_07,True,True,182/182,9773/9773
+debugging-05,ORIGINAL ANSWER,debugging-05_07,,False,159/182,9773/9773
+debugging-05,debugging-05_01,debugging-05_08,True,True,25/25,9930/9930
+debugging-05,debugging-05_03,debugging-05_08,False,True,25/25,9930/9930
+debugging-05,debugging-05_05,debugging-05_08,True,True,25/25,9930/9930
+debugging-05,debugging-05_06,debugging-05_08,True,True,25/25,9930/9930
+debugging-05,debugging-05_07,debugging-05_08,True,True,25/25,9930/9930
+debugging-05,debugging-05_08,debugging-05_08,True,True,25/25,9930/9930
+debugging-05,debugging-05_09,debugging-05_08,False,True,25/25,9929/9930
+debugging-05,debugging-05_10,debugging-05_08,True,True,25/25,9930/9930
+debugging-05,ORIGINAL ANSWER,debugging-05_08,,False,2/25,9930/9930
+debugging-05,debugging-05_01,debugging-05_09,False,False,299/300,9655/9655
+debugging-05,debugging-05_03,debugging-05_09,False,False,299/300,9655/9655
+debugging-05,debugging-05_05,debugging-05_09,False,False,299/300,9655/9655
+debugging-05,debugging-05_06,debugging-05_09,False,False,299/300,9655/9655
+debugging-05,debugging-05_07,debugging-05_09,False,False,299/300,9655/9655
+debugging-05,debugging-05_08,debugging-05_09,False,False,299/300,9655/9655
+debugging-05,debugging-05_09,debugging-05_09,True,True,300/300,9655/9655
+debugging-05,debugging-05_10,debugging-05_09,False,False,299/300,9655/9655
+debugging-05,ORIGINAL ANSWER,debugging-05_09,,False,276/300,9655/9655
+debugging-05,debugging-05_01,debugging-05_10,True,True,197/197,9758/9758
+debugging-05,debugging-05_03,debugging-05_10,False,True,197/197,9758/9758
+debugging-05,debugging-05_05,debugging-05_10,True,True,197/197,9758/9758
+debugging-05,debugging-05_06,debugging-05_10,True,True,197/197,9758/9758
+debugging-05,debugging-05_07,debugging-05_10,True,True,197/197,9758/9758
+debugging-05,debugging-05_08,debugging-05_10,True,True,197/197,9758/9758
+debugging-05,debugging-05_09,debugging-05_10,False,True,197/197,9757/9758
+debugging-05,debugging-05_10,debugging-05_10,True,True,197/197,9758/9758
+debugging-05,ORIGINAL ANSWER,debugging-05_10,,False,174/197,9758/9758
+debugging-06,debugging-06_01,debugging-06_01,True,True,249/249,13185/13185
+debugging-06,debugging-06_03,debugging-06_01,False,False,36/249,13185/13185
+debugging-06,debugging-06_05,debugging-06_01,True,False,36/249,13185/13185
+debugging-06,debugging-06_06,debugging-06_01,True,False,95/249,13181/13185
+debugging-06,debugging-06_07,debugging-06_01,True,False,36/249,13185/13185
+debugging-06,debugging-06_08,debugging-06_01,True,False,144/249,13183/13185
+debugging-06,debugging-06_09,debugging-06_01,True,False,112/249,13179/13185
+debugging-06,debugging-06_10,debugging-06_01,True,False,133/249,13169/13185
+debugging-06,ORIGINAL ANSWER,debugging-06_01,,False,34/249,13185/13185
+debugging-06,debugging-06_01,debugging-06_03,False,False,933/1089,11924/11976
+debugging-06,debugging-06_03,debugging-06_03,True,True,1089/1089,11976/11976
+debugging-06,debugging-06_05,debugging-06_03,False,True,1089/1089,11976/11976
+debugging-06,debugging-06_06,debugging-06_03,False,False,1031/1089,11930/11976
+debugging-06,debugging-06_07,debugging-06_03,False,True,1089/1089,11976/11976
+debugging-06,debugging-06_08,debugging-06_03,False,False,982/1089,11957/11976
+debugging-06,debugging-06_09,debugging-06_03,False,False,1033/1089,11929/11976
+debugging-06,debugging-06_10,debugging-06_03,False,False,950/1089,11952/11976
+debugging-06,ORIGINAL ANSWER,debugging-06_03,,False,1087/1089,11976/11976
+debugging-06,debugging-06_01,debugging-06_05,True,False,21/44,12856/13046
+debugging-06,debugging-06_03,debugging-06_05,False,True,44/44,13046/13046
+debugging-06,debugging-06_05,debugging-06_05,True,True,44/44,13046/13046
+debugging-06,debugging-06_06,debugging-06_05,True,False,26/44,12960/13046
+debugging-06,debugging-06_07,debugging-06_05,True,True,44/44,13046/13046
+debugging-06,debugging-06_08,debugging-06_05,True,False,27/44,12934/13046
+debugging-06,debugging-06_09,debugging-06_05,True,False,23/44,12960/13046
+debugging-06,debugging-06_10,debugging-06_05,True,False,9/44,12913/13046
+debugging-06,ORIGINAL ANSWER,debugging-06_05,,False,42/44,13046/13046
+debugging-06,debugging-06_01,debugging-06_06,True,False,189/231,13085/13193
+debugging-06,debugging-06_03,debugging-06_06,False,False,130/231,13192/13193
+debugging-06,debugging-06_05,debugging-06_06,True,False,130/231,13192/13193
+debugging-06,debugging-06_06,debugging-06_06,True,True,231/231,13193/13193
+debugging-06,debugging-06_07,debugging-06_06,True,False,130/231,13192/13193
+debugging-06,debugging-06_08,debugging-06_06,True,False,128/231,13082/13193
+debugging-06,debugging-06_09,debugging-06_06,True,False,183/231,13193/13193
+debugging-06,debugging-06_10,debugging-06_06,True,False,115/231,13073/13193
+debugging-06,ORIGINAL ANSWER,debugging-06_06,,False,130/231,13192/13193
+debugging-06,debugging-06_01,debugging-06_07,True,False,17/36,12834/13028
+debugging-06,debugging-06_03,debugging-06_07,False,True,36/36,13028/13028
+debugging-06,debugging-06_05,debugging-06_07,True,True,36/36,13028/13028
+debugging-06,debugging-06_06,debugging-06_07,True,False,21/36,12939/13028
+debugging-06,debugging-06_07,debugging-06_07,True,True,36/36,13028/13028
+debugging-06,debugging-06_08,debugging-06_07,True,False,19/36,12916/13028
+debugging-06,debugging-06_09,debugging-06_07,True,False,19/36,12938/13028
+debugging-06,debugging-06_10,debugging-06_07,True,False,8/36,12888/13028
+debugging-06,ORIGINAL ANSWER,debugging-06_07,,False,34/36,13028/13028
+debugging-06,debugging-06_01,debugging-06_08,True,False,163/201,12826/12895
+debugging-06,debugging-06_03,debugging-06_08,False,False,74/201,12893/12895
+debugging-06,debugging-06_05,debugging-06_08,True,False,74/201,12893/12895
+debugging-06,debugging-06_06,debugging-06_08,True,False,55/201,12824/12895
+debugging-06,debugging-06_07,debugging-06_08,True,False,74/201,12893/12895
+debugging-06,debugging-06_08,debugging-06_08,True,True,201/201,12895/12895
+debugging-06,debugging-06_09,debugging-06_08,True,False,45/201,12825/12895
+debugging-06,debugging-06_10,debugging-06_08,True,False,161/201,12881/12895
+debugging-06,ORIGINAL ANSWER,debugging-06_08,,False,74/201,12895/12895
+debugging-06,debugging-06_01,debugging-06_09,True,False,106/125,13180/13301
+debugging-06,debugging-06_03,debugging-06_09,False,False,76/125,13247/13301
+debugging-06,debugging-06_05,debugging-06_09,True,False,76/125,13247/13301
+debugging-06,debugging-06_06,debugging-06_09,True,False,103/125,13272/13301
+debugging-06,debugging-06_07,debugging-06_09,True,False,76/125,13247/13301
+debugging-06,debugging-06_08,debugging-06_09,True,False,58/125,13147/13301
+debugging-06,debugging-06_09,debugging-06_09,True,True,125/125,13301/13301
+debugging-06,debugging-06_10,debugging-06_09,True,False,54/125,13151/13301
+debugging-06,ORIGINAL ANSWER,debugging-06_09,,False,74/125,13247/13301
+debugging-06,debugging-06_01,debugging-06_10,True,False,227/299,13072/13127
+debugging-06,debugging-06_03,debugging-06_10,False,False,148/299,13115/13127
+debugging-06,debugging-06_05,debugging-06_10,True,False,148/299,13115/13127
+debugging-06,debugging-06_06,debugging-06_10,True,False,119/299,13070/13127
+debugging-06,debugging-06_07,debugging-06_10,True,False,148/299,13115/13127
+debugging-06,debugging-06_08,debugging-06_10,True,False,262/299,13115/13127
+debugging-06,debugging-06_09,debugging-06_10,True,False,131/299,13074/13127
+debugging-06,debugging-06_10,debugging-06_10,True,True,299/299,13127/13127
+debugging-06,ORIGINAL ANSWER,debugging-06_10,,False,148/299,13117/13127
+debugging-07,debugging-07_01,debugging-07_01,True,True,89/89,9971/9971
+debugging-07,debugging-07_03,debugging-07_01,True,False,23/89,9918/9971
+debugging-07,debugging-07_05,debugging-07_01,True,False,32/89,9911/9971
+debugging-07,debugging-07_06,debugging-07_01,True,False,32/89,9919/9971
+debugging-07,debugging-07_07,debugging-07_01,True,False,33/89,9922/9971
+debugging-07,debugging-07_08,debugging-07_01,True,False,32/89,9917/9971
+debugging-07,debugging-07_09,debugging-07_01,False,False,31/89,9919/9971
+debugging-07,debugging-07_10,debugging-07_01,True,False,33/89,9896/9971
+debugging-07,ORIGINAL ANSWER,debugging-07_01,,False,72/89,9971/9971
+debugging-07,debugging-07_01,debugging-07_03,True,False,910/1018,9017/9028
+debugging-07,debugging-07_03,debugging-07_03,True,True,1018/1018,9028/9028
+debugging-07,debugging-07_05,debugging-07_03,True,False,997/1018,9012/9028
+debugging-07,debugging-07_06,debugging-07_03,True,False,1011/1018,9017/9028
+debugging-07,debugging-07_07,debugging-07_03,True,False,1008/1018,9017/9028
+debugging-07,debugging-07_08,debugging-07_03,True,False,1010/1018,9015/9028
+debugging-07,debugging-07_09,debugging-07_03,False,False,1011/1018,9017/9028
+debugging-07,debugging-07_10,debugging-07_03,True,False,998/1018,8995/9028
+debugging-07,ORIGINAL ANSWER,debugging-07_03,,False,908/1018,9028/9028
+debugging-07,debugging-07_01,debugging-07_05,True,False,13/130,9916/9916
+debugging-07,debugging-07_03,debugging-07_05,True,False,94/130,9915/9916
+debugging-07,debugging-07_05,debugging-07_05,True,True,130/130,9916/9916
+debugging-07,debugging-07_06,debugging-07_05,True,False,111/130,9916/9916
+debugging-07,debugging-07_07,debugging-07_05,True,False,104/130,9916/9916
+debugging-07,debugging-07_08,debugging-07_05,True,False,110/130,9914/9916
+debugging-07,debugging-07_09,debugging-07_05,False,False,111/130,9916/9916
+debugging-07,debugging-07_10,debugging-07_05,True,False,105/130,9889/9916
+debugging-07,ORIGINAL ANSWER,debugging-07_05,,False,2/130,9916/9916
+debugging-07,debugging-07_01,debugging-07_06,True,False,37/146,9909/9909
+debugging-07,debugging-07_03,debugging-07_06,True,False,129/146,9908/9909
+debugging-07,debugging-07_05,debugging-07_06,True,False,135/146,9901/9909
+debugging-07,debugging-07_06,debugging-07_06,True,True,146/146,9909/9909
+debugging-07,debugging-07_07,debugging-07_06,True,False,139/146,9909/9909
+debugging-07,debugging-07_08,debugging-07_06,True,False,145/146,9907/9909
+debugging-07,debugging-07_09,debugging-07_06,False,True,146/146,9909/9909
+debugging-07,debugging-07_10,debugging-07_06,True,False,138/146,9882/9909
+debugging-07,ORIGINAL ANSWER,debugging-07_06,,False,26/146,9909/9909
+debugging-07,debugging-07_01,debugging-07_07,True,False,21/126,9964/9964
+debugging-07,debugging-07_03,debugging-07_07,True,False,109/126,9943/9964
+debugging-07,debugging-07_05,debugging-07_07,True,False,111/126,9953/9964
+debugging-07,debugging-07_06,debugging-07_07,True,False,122/126,9944/9964
+debugging-07,debugging-07_07,debugging-07_07,True,True,126/126,9964/9964
+debugging-07,debugging-07_08,debugging-07_07,True,False,122/126,9942/9964
+debugging-07,debugging-07_09,debugging-07_07,False,False,122/126,9961/9964
+debugging-07,debugging-07_10,debugging-07_07,True,False,115/126,9917/9964
+debugging-07,ORIGINAL ANSWER,debugging-07_07,,False,10/126,9946/9964
+debugging-07,debugging-07_01,debugging-07_08,True,False,101/212,9834/9834
+debugging-07,debugging-07_03,debugging-07_08,True,False,192/212,9833/9834
+debugging-07,debugging-07_05,debugging-07_08,True,False,198/212,9826/9834
+debugging-07,debugging-07_06,debugging-07_08,True,False,209/212,9834/9834
+debugging-07,debugging-07_07,debugging-07_08,True,False,203/212,9834/9834
+debugging-07,debugging-07_08,debugging-07_08,True,True,212/212,9834/9834
+debugging-07,debugging-07_09,debugging-07_08,False,False,209/212,9834/9834
+debugging-07,debugging-07_10,debugging-07_08,True,False,201/212,9813/9834
+debugging-07,ORIGINAL ANSWER,debugging-07_08,,False,92/212,9832/9834
+debugging-07,debugging-07_01,debugging-07_09,False,False,24/130,9890/9890
+debugging-07,debugging-07_03,debugging-07_09,False,False,113/130,9889/9890
+debugging-07,debugging-07_05,debugging-07_09,False,False,119/130,9882/9890
+debugging-07,debugging-07_06,debugging-07_09,False,True,130/130,9890/9890
+debugging-07,debugging-07_07,debugging-07_09,False,False,123/130,9890/9890
+debugging-07,debugging-07_08,debugging-07_09,False,False,129/130,9888/9890
+debugging-07,debugging-07_09,debugging-07_09,True,True,130/130,9890/9890
+debugging-07,debugging-07_10,debugging-07_09,False,False,122/130,9863/9890
+debugging-07,ORIGINAL ANSWER,debugging-07_09,,False,15/130,9889/9890
+debugging-07,debugging-07_01,debugging-07_10,True,False,19/141,9904/9913
+debugging-07,debugging-07_03,debugging-07_10,True,False,101/141,9900/9913
+debugging-07,debugging-07_05,debugging-07_10,True,False,109/141,9893/9913
+debugging-07,debugging-07_06,debugging-07_10,True,False,118/141,9901/9913
+debugging-07,debugging-07_07,debugging-07_10,True,False,114/141,9899/9913
+debugging-07,debugging-07_08,debugging-07_10,True,False,121/141,9901/9913
+debugging-07,debugging-07_09,debugging-07_10,False,False,118/141,9901/9913
+debugging-07,debugging-07_10,debugging-07_10,True,True,141/141,9913/9913
+debugging-07,ORIGINAL ANSWER,debugging-07_10,,False,8/141,9904/9913
+debugging-08,debugging-08_01,debugging-08_01,True,True,204/204,13073/13073
+debugging-08,debugging-08_03,debugging-08_01,False,False,144/204,13059/13073
+debugging-08,debugging-08_05,debugging-08_01,True,False,117/204,13044/13073
+debugging-08,debugging-08_06,debugging-08_01,True,False,146/204,13055/13073
+debugging-08,debugging-08_07,debugging-08_01,True,False,133/204,13058/13073
+debugging-08,debugging-08_08,debugging-08_01,True,False,132/204,13056/13073
+debugging-08,debugging-08_09,debugging-08_01,True,False,116/204,13044/13073
+debugging-08,debugging-08_10,debugging-08_01,True,False,151/204,13069/13073
+debugging-08,ORIGINAL ANSWER,debugging-08_01,,False,130/204,13073/13073
+debugging-08,debugging-08_01,debugging-08_03,False,False,558/575,12585/12646
+debugging-08,debugging-08_03,debugging-08_03,True,True,575/575,12646/12646
+debugging-08,debugging-08_05,debugging-08_03,False,False,531/575,12606/12646
+debugging-08,debugging-08_06,debugging-08_03,False,False,565/575,12634/12646
+debugging-08,debugging-08_07,debugging-08_03,False,False,550/575,12640/12646
+debugging-08,debugging-08_08,debugging-08_03,False,False,555/575,12643/12646
+debugging-08,debugging-08_09,debugging-08_03,False,False,538/575,12620/12646
+debugging-08,debugging-08_10,debugging-08_03,False,False,565/575,12635/12646
+debugging-08,ORIGINAL ANSWER,debugging-08_03,,False,544/575,12639/12646
+debugging-08,debugging-08_01,debugging-08_05,True,False,27/73,13113/13183
+debugging-08,debugging-08_03,debugging-08_05,False,False,22/73,13150/13183
+debugging-08,debugging-08_05,debugging-08_05,True,True,73/73,13183/13183
+debugging-08,debugging-08_06,debugging-08_05,True,False,28/73,13142/13183
+debugging-08,debugging-08_07,debugging-08_05,True,False,22/73,13147/13183
+debugging-08,debugging-08_08,debugging-08_05,True,False,23/73,13151/13183
+debugging-08,debugging-08_09,debugging-08_05,True,False,39/73,13166/13183
+debugging-08,debugging-08_10,debugging-08_05,True,False,25/73,13160/13183
+debugging-08,ORIGINAL ANSWER,debugging-08_05,,False,26/73,13170/13183
+debugging-08,debugging-08_01,debugging-08_06,True,False,209/245,12992/13036
+debugging-08,debugging-08_03,debugging-08_06,False,False,232/245,13027/13036
+debugging-08,debugging-08_05,debugging-08_06,True,False,171/245,13024/13036
+debugging-08,debugging-08_06,debugging-08_06,True,True,245/245,13036/13036
+debugging-08,debugging-08_07,debugging-08_06,True,False,216/245,13020/13036
+debugging-08,debugging-08_08,debugging-08_06,True,False,225/245,13017/13036
+debugging-08,debugging-08_09,debugging-08_06,True,False,192/245,13022/13036
+debugging-08,debugging-08_10,debugging-08_06,True,False,221/245,13025/13036
+debugging-08,ORIGINAL ANSWER,debugging-08_06,,False,205/245,13036/13036
+debugging-08,debugging-08_01,debugging-08_07,True,False,79/104,13112/13177
+debugging-08,debugging-08_03,debugging-08_07,False,False,84/104,13166/13177
+debugging-08,debugging-08_05,debugging-08_07,True,False,46/104,13148/13177
+debugging-08,debugging-08_06,debugging-08_07,True,False,83/104,13153/13177
+debugging-08,debugging-08_07,debugging-08_07,True,True,104/104,13177/13177
+debugging-08,debugging-08_08,debugging-08_07,True,False,81/104,13174/13177
+debugging-08,debugging-08_09,debugging-08_07,True,False,46/104,13156/13177
+debugging-08,debugging-08_10,debugging-08_07,True,False,84/104,13164/13177
+debugging-08,ORIGINAL ANSWER,debugging-08_07,,False,71/104,13164/13177
+debugging-08,debugging-08_01,debugging-08_08,True,False,251/296,12912/12954
+debugging-08,debugging-08_03,debugging-08_08,False,False,282/296,12951/12954
+debugging-08,debugging-08_05,debugging-08_08,True,False,234/296,12944/12954
+debugging-08,debugging-08_06,debugging-08_08,True,False,274/296,12943/12954
+debugging-08,debugging-08_07,debugging-08_08,True,False,276/296,12954/12954
+debugging-08,debugging-08_08,debugging-08_08,True,True,296/296,12954/12954
+debugging-08,debugging-08_09,debugging-08_08,True,False,254/296,12949/12954
+debugging-08,debugging-08_10,debugging-08_08,True,False,270/296,12950/12954
+debugging-08,ORIGINAL ANSWER,debugging-08_08,,False,255/296,12954/12954
+debugging-08,debugging-08_01,debugging-08_09,True,False,260/331,12900/12944
+debugging-08,debugging-08_03,debugging-08_09,False,False,278/331,12940/12944
+debugging-08,debugging-08_05,debugging-08_09,True,False,285/331,12939/12944
+debugging-08,debugging-08_06,debugging-08_09,True,False,282/331,12932/12944
+debugging-08,debugging-08_07,debugging-08_09,True,False,259/331,12943/12944
+debugging-08,debugging-08_08,debugging-08_09,True,False,275/331,12943/12944
+debugging-08,debugging-08_09,debugging-08_09,True,True,331/331,12944/12944
+debugging-08,debugging-08_10,debugging-08_09,True,False,266/331,12939/12944
+debugging-08,ORIGINAL ANSWER,debugging-08_09,,False,267/331,12943/12944
+debugging-08,debugging-08_01,debugging-08_10,True,False,66/92,13101/13132
+debugging-08,debugging-08_03,debugging-08_10,False,False,85/92,13122/13132
+debugging-08,debugging-08_05,debugging-08_10,True,False,54/92,13099/13132
+debugging-08,debugging-08_06,debugging-08_10,True,False,79/92,13114/13132
+debugging-08,debugging-08_07,debugging-08_10,True,False,71/92,13124/13132
+debugging-08,debugging-08_08,debugging-08_10,True,False,70/92,13122/13132
+debugging-08,debugging-08_09,debugging-08_10,True,False,52/92,13100/13132
+debugging-08,debugging-08_10,debugging-08_10,True,True,92/92,13132/13132
+debugging-08,ORIGINAL ANSWER,debugging-08_10,,False,63/92,13132/13132
+debugging-09,debugging-09_01,debugging-09_01,True,True,84/84,5994/5994
+debugging-09,debugging-09_03,debugging-09_01,False,True,84/84,5992/5994
+debugging-09,debugging-09_05,debugging-09_01,True,True,84/84,5994/5994
+debugging-09,debugging-09_06,debugging-09_01,True,True,84/84,5994/5994
+debugging-09,debugging-09_07,debugging-09_01,True,True,84/84,5994/5994
+debugging-09,debugging-09_08,debugging-09_01,True,False,74/84,5994/5994
+debugging-09,debugging-09_09,debugging-09_01,True,True,84/84,5994/5994
+debugging-09,debugging-09_10,debugging-09_01,True,True,84/84,5994/5994
+debugging-09,ORIGINAL ANSWER,debugging-09_01,,True,84/84,5994/5994
+debugging-09,debugging-09_01,debugging-09_03,False,True,402/402,5773/5775
+debugging-09,debugging-09_03,debugging-09_03,True,True,402/402,5775/5775
+debugging-09,debugging-09_05,debugging-09_03,False,True,402/402,5773/5775
+debugging-09,debugging-09_06,debugging-09_03,False,True,402/402,5773/5775
+debugging-09,debugging-09_07,debugging-09_03,False,True,402/402,5773/5775
+debugging-09,debugging-09_08,debugging-09_03,False,False,402/402,5763/5775
+debugging-09,debugging-09_09,debugging-09_03,False,True,402/402,5773/5775
+debugging-09,debugging-09_10,debugging-09_03,False,True,402/402,5773/5775
+debugging-09,ORIGINAL ANSWER,debugging-09_03,,True,402/402,5773/5775
+debugging-09,debugging-09_01,debugging-09_05,True,False,244/279,6187/6187
+debugging-09,debugging-09_03,debugging-09_05,False,True,279/279,6185/6187
+debugging-09,debugging-09_05,debugging-09_05,True,True,279/279,6187/6187
+debugging-09,debugging-09_06,debugging-09_05,True,False,244/279,6187/6187
+debugging-09,debugging-09_07,debugging-09_05,True,False,244/279,6187/6187
+debugging-09,debugging-09_08,debugging-09_05,True,False,244/279,6177/6187
+debugging-09,debugging-09_09,debugging-09_05,True,True,279/279,6187/6187
+debugging-09,debugging-09_10,debugging-09_05,True,True,279/279,6187/6187
+debugging-09,ORIGINAL ANSWER,debugging-09_05,,True,279/279,6187/6187
+debugging-09,debugging-09_01,debugging-09_06,True,True,228/228,5944/5944
+debugging-09,debugging-09_03,debugging-09_06,False,True,228/228,5942/5944
+debugging-09,debugging-09_05,debugging-09_06,True,True,228/228,5944/5944
+debugging-09,debugging-09_06,debugging-09_06,True,True,228/228,5944/5944
+debugging-09,debugging-09_07,debugging-09_06,True,True,228/228,5944/5944
+debugging-09,debugging-09_08,debugging-09_06,True,False,218/228,5944/5944
+debugging-09,debugging-09_09,debugging-09_06,True,True,228/228,5944/5944
+debugging-09,debugging-09_10,debugging-09_06,True,True,228/228,5944/5944
+debugging-09,ORIGINAL ANSWER,debugging-09_06,,True,228/228,5944/5944
+debugging-09,debugging-09_01,debugging-09_07,True,True,202/202,5970/5970
+debugging-09,debugging-09_03,debugging-09_07,False,True,202/202,5968/5970
+debugging-09,debugging-09_05,debugging-09_07,True,True,202/202,5970/5970
+debugging-09,debugging-09_06,debugging-09_07,True,True,202/202,5970/5970
+debugging-09,debugging-09_07,debugging-09_07,True,True,202/202,5970/5970
+debugging-09,debugging-09_08,debugging-09_07,True,False,198/202,5964/5970
+debugging-09,debugging-09_09,debugging-09_07,True,True,202/202,5970/5970
+debugging-09,debugging-09_10,debugging-09_07,True,True,202/202,5970/5970
+debugging-09,ORIGINAL ANSWER,debugging-09_07,,True,202/202,5970/5970
+debugging-09,debugging-09_01,debugging-09_08,True,False,167/177,5992/5992
+debugging-09,debugging-09_03,debugging-09_08,False,False,167/177,5990/5992
+debugging-09,debugging-09_05,debugging-09_08,True,False,167/177,5992/5992
+debugging-09,debugging-09_06,debugging-09_08,True,False,167/177,5992/5992
+debugging-09,debugging-09_07,debugging-09_08,True,False,167/177,5992/5992
+debugging-09,debugging-09_08,debugging-09_08,True,True,177/177,5992/5992
+debugging-09,debugging-09_09,debugging-09_08,True,False,167/177,5992/5992
+debugging-09,debugging-09_10,debugging-09_08,True,False,167/177,5992/5992
+debugging-09,ORIGINAL ANSWER,debugging-09_08,,False,167/177,5992/5992
+debugging-09,debugging-09_01,debugging-09_09,True,True,25/25,6152/6152
+debugging-09,debugging-09_03,debugging-09_09,False,True,25/25,6150/6152
+debugging-09,debugging-09_05,debugging-09_09,True,True,25/25,6152/6152
+debugging-09,debugging-09_06,debugging-09_09,True,True,25/25,6152/6152
+debugging-09,debugging-09_07,debugging-09_09,True,True,25/25,6152/6152
+debugging-09,debugging-09_08,debugging-09_09,True,True,25/25,6142/6152
+debugging-09,debugging-09_09,debugging-09_09,True,True,25/25,6152/6152
+debugging-09,debugging-09_10,debugging-09_09,True,True,25/25,6152/6152
+debugging-09,ORIGINAL ANSWER,debugging-09_09,,True,25/25,6152/6152
+debugging-09,debugging-09_01,debugging-09_10,True,False,321/356,6110/6110
+debugging-09,debugging-09_03,debugging-09_10,False,True,356/356,6108/6110
+debugging-09,debugging-09_05,debugging-09_10,True,True,356/356,6110/6110
+debugging-09,debugging-09_06,debugging-09_10,True,False,321/356,6110/6110
+debugging-09,debugging-09_07,debugging-09_10,True,False,321/356,6110/6110
+debugging-09,debugging-09_08,debugging-09_10,True,False,321/356,6100/6110
+debugging-09,debugging-09_09,debugging-09_10,True,True,356/356,6110/6110
+debugging-09,debugging-09_10,debugging-09_10,True,True,356/356,6110/6110
+debugging-09,ORIGINAL ANSWER,debugging-09_10,,True,356/356,6110/6110
+debugging-10,debugging-10_03,debugging-10_03,True,True,6344/6344,288133/288133
+debugging-10,debugging-10_05,debugging-10_03,True,False,6316/6344,288117/288133
+debugging-10,debugging-10_06,debugging-10_03,True,False,5996/6344,288086/288133
+debugging-10,debugging-10_07,debugging-10_03,True,False,6316/6344,288116/288133
+debugging-10,debugging-10_08,debugging-10_03,True,False,5996/6344,288086/288133
+debugging-10,debugging-10_09,debugging-10_03,True,False,6316/6344,288117/288133
+debugging-10,debugging-10_10,debugging-10_03,True,False,6316/6344,288117/288133
+debugging-10,ORIGINAL ANSWER,debugging-10_03,,False,6316/6344,288117/288133
+debugging-10,debugging-10_03,debugging-10_05,True,False,181/191,294434/294478
+debugging-10,debugging-10_05,debugging-10_05,True,True,191/191,294478/294478
+debugging-10,debugging-10_06,debugging-10_05,True,False,21/191,294110/294478
+debugging-10,debugging-10_07,debugging-10_05,True,True,191/191,294477/294478
+debugging-10,debugging-10_08,debugging-10_05,True,False,15/191,294110/294478
+debugging-10,debugging-10_09,debugging-10_05,True,True,191/191,294478/294478
+debugging-10,debugging-10_10,debugging-10_05,True,True,191/191,294478/294478
+debugging-10,ORIGINAL ANSWER,debugging-10_05,,True,191/191,294478/294478
+debugging-10,debugging-10_03,debugging-10_06,True,False,4177/4545,289827/289854
+debugging-10,debugging-10_05,debugging-10_06,True,False,4177/4545,289854/289854
+debugging-10,debugging-10_06,debugging-10_06,True,True,4545/4545,289854/289854
+debugging-10,debugging-10_07,debugging-10_06,True,False,4177/4545,289853/289854
+debugging-10,debugging-10_08,debugging-10_06,True,True,4545/4545,289854/289854
+debugging-10,debugging-10_09,debugging-10_06,True,False,4177/4545,289854/289854
+debugging-10,debugging-10_10,debugging-10_06,True,False,4177/4545,289854/289854
+debugging-10,ORIGINAL ANSWER,debugging-10_06,,False,4177/4545,289854/289854
+debugging-10,debugging-10_03,debugging-10_07,True,False,37/38,294307/294351
+debugging-10,debugging-10_05,debugging-10_07,True,False,37/38,294351/294351
+debugging-10,debugging-10_06,debugging-10_07,True,False,36/38,293984/294351
+debugging-10,debugging-10_07,debugging-10_07,True,True,38/38,294351/294351
+debugging-10,debugging-10_08,debugging-10_07,True,False,36/38,293984/294351
+debugging-10,debugging-10_09,debugging-10_07,True,False,37/38,294351/294351
+debugging-10,debugging-10_10,debugging-10_07,True,False,37/38,294351/294351
+debugging-10,ORIGINAL ANSWER,debugging-10_07,,False,37/38,294351/294351
+debugging-10,debugging-10_03,debugging-10_08,True,False,86/455,294104/294130
+debugging-10,debugging-10_05,debugging-10_08,True,False,87/455,294130/294130
+debugging-10,debugging-10_06,debugging-10_08,True,True,455/455,294130/294130
+debugging-10,debugging-10_07,debugging-10_08,True,False,87/455,294129/294130
+debugging-10,debugging-10_08,debugging-10_08,True,True,455/455,294130/294130
+debugging-10,debugging-10_09,debugging-10_08,True,False,87/455,294130/294130
+debugging-10,debugging-10_10,debugging-10_08,True,False,87/455,294130/294130
+debugging-10,ORIGINAL ANSWER,debugging-10_08,,False,87/455,294130/294130
+debugging-10,debugging-10_03,debugging-10_09,True,True,42/42,294396/294440
+debugging-10,debugging-10_05,debugging-10_09,True,True,42/42,294440/294440
+debugging-10,debugging-10_06,debugging-10_09,True,False,34/42,294080/294440
+debugging-10,debugging-10_07,debugging-10_09,True,True,42/42,294439/294440
+debugging-10,debugging-10_08,debugging-10_09,True,False,34/42,294080/294440
+debugging-10,debugging-10_09,debugging-10_09,True,True,42/42,294440/294440
+debugging-10,debugging-10_10,debugging-10_09,True,True,42/42,294440/294440
+debugging-10,ORIGINAL ANSWER,debugging-10_09,,True,42/42,294440/294440
+debugging-10,debugging-10_03,debugging-10_10,True,True,107/107,293405/293441
+debugging-10,debugging-10_05,debugging-10_10,True,True,107/107,293441/293441
+debugging-10,debugging-10_06,debugging-10_10,True,True,107/107,293120/293441
+debugging-10,debugging-10_07,debugging-10_10,True,True,107/107,293440/293441
+debugging-10,debugging-10_08,debugging-10_10,True,True,107/107,293120/293441
+debugging-10,debugging-10_09,debugging-10_10,True,True,107/107,293441/293441
+debugging-10,debugging-10_10,debugging-10_10,True,True,107/107,293441/293441
+debugging-10,ORIGINAL ANSWER,debugging-10_10,,True,107/107,293441/293441

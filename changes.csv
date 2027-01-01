@@ -1,0 +1,627 @@
+﻿workbook,changed_by,first_cell,cells,other_side,formula_before,formula_after,value_before,value_after,custodes_tasks
+debugging-01,Custodes,Ex 5 - M&A!AA59,2,same,'=+$T33*X$19*X$28,'=+$AA33*X$19*X$28,6.9,0,"01_01, 01_06, 01_09, 01_10"
+debugging-01,Custodes,Ex 5 - M&A!AB60,1,same,'=+$U33*X$19*X$28,'=+$AB33*X$19*X$28,6.9,0,"01_01, 01_06, 01_09, 01_10"
+debugging-01,Custodes,Ex 5 - M&A!C4,1,same,3,'=+'Ex 1 - LBO'!$C$9,3,1,01_09
+debugging-01,Custodes,Ex 5 - M&A!D53,4,same,'=+D52/D42,'=+D52/D42,#DIV/0!,0.7,01_09
+debugging-01,Custodes,Ex 5 - M&A!D63,4,same,'=+D62/D42,'=+D62/D42,#DIV/0!,0.25,01_09
+debugging-01,Custodes,Ex 5 - M&A!D73,4,same,'=+D72/D42,'=+D72/D42,#DIV/0!,0.35,01_09
+debugging-01,Custodes,Ex 5 - M&A!E43,3,same,'=+E42/D42-1,'=+E42/D42-1,#DIV/0!,2.12,01_09
+debugging-01,Custodes,Ex 5 - M&A!Z58,3,same,'=+$S33*X$19*X$28,'=+$Z33*X$19*X$28,6.9,0,"01_01, 01_06, 01_09, 01_10"
+debugging-01,reviewed version,Ex 1 - LBO!AI44,1,not in Custodes,13.81209,14.2034,13.81209,14.2034,
+debugging-01,reviewed version,Ex 1 - LBO!I19,1,not in Custodes,'=+'Ex 3 - PF P&L'!C16,'=('Ex 4 - Organic Operating Model'!U18+$C$10*'Ex 5 - M&A'!Q42)/'Ex 4 - Organic Operating Model'!$F$18-1,0.04,0.050000000000000044,
+debugging-01,reviewed version,Ex 1 - LBO!I20,1,not in Custodes,'=+'Ex 3 - PF P&L'!C16,'=('Ex 4 - Organic Operating Model'!AB18+$C$10*'Ex 5 - M&A'!X42)/'Ex 4 - Organic Operating Model'!$F$18-1,0.04,0.030000000000000027,
+debugging-01,reviewed version,Ex 1 - LBO!I23,5,not in Custodes,'=+'Ex 3 - PF P&L'!C22,'=('Ex 4 - Organic Operating Model'!N28+$C$10*'Ex 5 - M&A'!J52)/('Ex 4 - Organic Operating Model'!N18+$C$10*'Ex 5 - M&A'!J42),0.355465507945238,0.3594537056068311,
+debugging-01,reviewed version,Ex 1 - LBO!I24,5,not in Custodes,'=+'Ex 3 - PF P&L'!C22,'=('Ex 4 - Organic Operating Model'!U28+$C$10*'Ex 5 - M&A'!Q52)/('Ex 4 - Organic Operating Model'!U18+$C$10*'Ex 5 - M&A'!Q42),0.355465507945238,0.3594537056068311,
+debugging-01,reviewed version,Ex 1 - LBO!I25,5,not in Custodes,'=+'Ex 3 - PF P&L'!C22,'=('Ex 4 - Organic Operating Model'!AB28+$C$10*'Ex 5 - M&A'!X52)/('Ex 4 - Organic Operating Model'!AB18+$C$10*'Ex 5 - M&A'!X42),0.355465507945238,0.3594537056068311,
+debugging-01,reviewed version,Ex 1 - LBO!I28,5,not in Custodes,'=+'Ex 3 - PF P&L'!C28,'=('Ex 4 - Organic Operating Model'!N40+$C$10*'Ex 5 - M&A'!J72)/('Ex 4 - Organic Operating Model'!N18+$C$10*'Ex 5 - M&A'!J42),0.165506960056454,0.16949515771804677,
+debugging-01,reviewed version,Ex 1 - LBO!I29,1,not in Custodes,'='Ex 3 - PF P&L'!C28,'=('Ex 4 - Organic Operating Model'!U40+$C$10*'Ex 5 - M&A'!Q72)/('Ex 4 - Organic Operating Model'!U18+$C$10*'Ex 5 - M&A'!Q42),0.165506960056454,0.16949515771804677,
+debugging-01,reviewed version,Ex 1 - LBO!I30,5,not in Custodes,'=+'Ex 3 - PF P&L'!C28,'=('Ex 4 - Organic Operating Model'!AB40+$C$10*'Ex 5 - M&A'!X72)/('Ex 4 - Organic Operating Model'!AB18+$C$10*'Ex 5 - M&A'!X42),0.165506960056454,0.16949515771804677,
+debugging-01,reviewed version,Ex 1 - LBO!J18,4,not in Custodes,'=+'Ex 3 - PF P&L'!D16,'=('Ex 4 - Organic Operating Model'!O18+$C$10*'Ex 5 - M&A'!K42)/('Ex 4 - Organic Operating Model'!N18+$C$10*'Ex 5 - M&A'!J42)-1,0.052,0.05518179504149079,
+debugging-01,reviewed version,Ex 1 - LBO!J19,4,not in Custodes,'=+'Ex 3 - PF P&L'!D16,'=('Ex 4 - Organic Operating Model'!V18+$C$10*'Ex 5 - M&A'!R42)/('Ex 4 - Organic Operating Model'!U18+$C$10*'Ex 5 - M&A'!Q42)-1,0.052,0.0693029844631432,
+debugging-01,reviewed version,Ex 1 - LBO!J20,4,not in Custodes,'=+'Ex 3 - PF P&L'!D16,'=('Ex 4 - Organic Operating Model'!AC18+$C$10*'Ex 5 - M&A'!Y42)/('Ex 4 - Organic Operating Model'!AB18+$C$10*'Ex 5 - M&A'!X42)-1,0.052,0.030000000000000027,
+debugging-01,reviewed version,Ex 1 - LBO!J29,4,not in Custodes,'=+'Ex 3 - PF P&L'!D28,'=('Ex 4 - Organic Operating Model'!V40+$C$10*'Ex 5 - M&A'!R72)/('Ex 4 - Organic Operating Model'!V18+$C$10*'Ex 5 - M&A'!R42),0.176506960056454,0.1816121901157383,
+debugging-01,reviewed version,Ex 1 - LBO!O89,1,not in Custodes,Cash Flow Avaliable After PIK Payment,Cash Flow Available After PIK Payment,Cash Flow Avaliable After PIK Payment,Cash Flow Available After PIK Payment,
+debugging-01,reviewed version,Ex 1 - LBO!P76,1,not in Custodes,,'=F18,,3498.8559999999998,
+debugging-01,reviewed version,Ex 1 - LBO!W25,1,not in Custodes,Equity Contributed for Add-On Acquistions,Equity Contributed for Add-On Acquisitions,Equity Contributed for Add-On Acquistions,Equity Contributed for Add-On Acquisitions,
+debugging-01,reviewed version,Ex 2 - Valuation Bridge!B36,1,not in Custodes,\\,,\\,,
+debugging-01,reviewed version,Ex 3 - PF P&L!I11,1,not in Custodes,26P - '30P CAGR,'26P - '30P CAGR,26P - '30P CAGR,'26P - '30P CAGR,
+debugging-01,reviewed version,Ex 4 - Organic Operating Model!F27,1,not in Custodes,2883.647,2811.333,2883.647,2811.333,
+debugging-01,reviewed version,Ex 5 - M&A!AA59,2,in Custodes,'=+$T33*X$19*X$28,'=+$AA33*X$19*X$28,6.9,0,"01_01, 01_06, 01_09, 01_10"
+debugging-01,reviewed version,Ex 5 - M&A!AA63,2,not in Custodes,"'=+IFERROR(AA62/Z62-1,""N/A"")","'=+IFERROR(AA62/AA42,""N/A"")",2.12,N/A,
+debugging-01,reviewed version,Ex 5 - M&A!AB60,1,in Custodes,'=+$U33*X$19*X$28,'=+$AB33*X$19*X$28,6.9,0,"01_01, 01_06, 01_09, 01_10"
+debugging-01,reviewed version,Ex 5 - M&A!B80,4,not in Custodes,% Debt Consideration,Debt Consideration,% Debt Consideration,Debt Consideration,
+debugging-01,reviewed version,Ex 5 - M&A!B81,4,not in Custodes,% Equity Consideration,Equity Consideration,% Equity Consideration,Equity Consideration,
+debugging-01,reviewed version,Ex 5 - M&A!C4,1,in Custodes,3,'=+'Ex 1 - LBO'!$C$9,3,1,01_09
+debugging-01,reviewed version,Ex 5 - M&A!D53,4,in Custodes,'=+D52/D42,'=+D52/D42,#DIV/0!,0.7,01_09
+debugging-01,reviewed version,Ex 5 - M&A!D63,4,in Custodes,'=+D62/D42,'=+D62/D42,#DIV/0!,0.25,01_09
+debugging-01,reviewed version,Ex 5 - M&A!D73,4,in Custodes,'=+D72/D42,'=+D72/D42,#DIV/0!,0.35,01_09
+debugging-01,reviewed version,Ex 5 - M&A!E43,3,in Custodes,'=+E42/D42-1,'=+E42/D42-1,#DIV/0!,2.1199999999999997,01_09
+debugging-01,reviewed version,Ex 5 - M&A!Z58,3,in Custodes,'=+$S33*X$19*X$28,'=+$Z33*X$19*X$28,6.9,0,"01_01, 01_06, 01_09, 01_10"
+debugging-01,reviewed version,Ex 6 - Amdocs Historical M&A!B5,1,not in Custodes,($ in miillions),($ in millions),($ in miillions),($ in millions),
+debugging-01,reviewed version,Ex 8 - Public Comps!B37,1,not in Custodes,"'- For EV/EBITDA, assmues that the ceiling EV/EBITDA is 40.0x","'- For EV/EBITDA, assumes that the ceiling EV/EBITDA is 40.0x","'- For EV/EBITDA, assmues that the ceiling EV/EBITDA is 40.0x","'- For EV/EBITDA, assumes that the ceiling EV/EBITDA is 40.0x",
+debugging-01,reviewed version,Ex 8 - Public Comps!F12,1,not in Custodes,3.7,1.7,3.7,1.7,
+debugging-02,Custodes,Berk-Hath Investment Package!E4,1,same,Investment Package - Senstivity Analysis,Investment Package - Sensitivity Analysis,Investment Package - Senstivity Analysis,Investment Package - Sensitivity Analysis,02_07
+debugging-02,Custodes,DCF!B3,1,same,"Value of Andarko on December 31, 2018 ","Value of Anadarko on December 31, 2018 ","Value of Andarko on December 31, 2018 ","Value of Anadarko on December 31, 2018 ",02_07
+debugging-02,Custodes,Merger Model!E29,1,same,'=+E18+E23-E25-E26,'=+E18+E23-E25-E26-C10*C11,104719.90666599,74966.2066659901,"02_03, 02_07"
+debugging-02,Custodes,Merger Model!E57,1,same,'=E46+E51-E53-E54,'=E46+E51-E53-E54-C38*C39,104719.90666599,85556.5066659901,"02_03, 02_07"
+debugging-02,Custodes,Synergies!Q11,1,same,'='Exhibit 3'!$D$14,'=+'Exhibit 8b'!$D$7,65,125.98999786377,"02_03, 02_06, 02_10"
+debugging-02,Custodes,Synergies!Q17,1,same,'=Q11*Q15,'=+Q15*Q16,32779.5,8194.875,"02_03, 02_06, 02_08, 02_10"
+debugging-02,Custodes,Synergies!Q17,1,same,'=Q11*Q15,'=Q16*Q15,32779.5,8194.875,02_07
+debugging-02,Custodes,Synergies!Q24,1,same,'=Q17-Q22,'=+Q19-Q22,9178.26038475034,-2723.9760652497,02_08
+debugging-02,Custodes,WACC!F17,1,same,Net Income to Commmon,Net Income to Common,Net Income to Commmon,Net Income to Common,02_07
+debugging-02,Custodes,WACC!G13,7,same,'=G12+G7,'=G8+G7,27360,38525.512,02_08
+debugging-02,reviewed version,Berk-Hath Investment Package!E4,1,in Custodes,Investment Package - Senstivity Analysis,Investment Package - Sensitivity Analysis,Investment Package - Senstivity Analysis,Investment Package - Sensitivity Analysis,02_07
+debugging-02,reviewed version,DCF!B3,1,in Custodes,"Value of Andarko on December 31, 2018 ","Value of Anadarko on December 31, 2018 ","Value of Andarko on December 31, 2018 ","Value of Anadarko on December 31, 2018 ",02_07
+debugging-02,reviewed version,DCF!H24,1,not in Custodes,'=(('Exhibit 2'!C13-'Exhibit 2'!C9-'Exhibit 2'!C23)-('Exhibit 2'!B13-'Exhibit 2'!B9-'Exhibit 2'!B23))*-1,'=(('Exhibit 2'!C13-'Exhibit 2'!C9-('Exhibit 2'!C23-'Exhibit 2'!C21-'Exhibit 2'!G6))-('Exhibit 2'!B13-'Exhibit 2'!B9-('Exhibit 2'!B23-'Exhibit 2'!B21-'Exhibit 2'!F6)))*-1,461,-365,
+debugging-02,reviewed version,DCF!I2,1,not in Custodes,0,1,0,1,
+debugging-02,reviewed version,Exhibit 5!A15,1,not in Custodes,"Source: Source: U.S. Department of the Treasury (https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/textview.aspx?data=yield), accessed Nov. 16, 2019.","Source: U.S. Department of the Treasury (https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/textview.aspx?data=yield), accessed Nov. 16, 2019.","Source: Source: U.S. Department of the Treasury (https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/textview.aspx?data=yield), accessed Nov. 16, 2019.","Source: U.S. Department of the Treasury (https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/textview.aspx?data=yield), accessed Nov. 16, 2019.",
+debugging-02,reviewed version,Exhibit 6!A1,1,not in Custodes,"Exhibit 6     Oil & Gas Company Operating and Financial Performance ($ millions, unless stated otherwise; Dec. 31. 2018)","Exhibit 6     Oil & Gas Company Operating and Financial Performance ($ millions, unless stated otherwise; Dec. 31, 2018)","Exhibit 6     Oil & Gas Company Operating and Financial Performance ($ millions, unless stated otherwise; Dec. 31. 2018)","Exhibit 6     Oil & Gas Company Operating and Financial Performance ($ millions, unless stated otherwise; Dec. 31, 2018)",
+debugging-02,reviewed version,Exhibit 7!C18,1,not in Custodes,ExxonMobile Corporation,ExxonMobil Corporation,ExxonMobile Corporation,ExxonMobil Corporation,
+debugging-02,reviewed version,Exhibit 7!C24,1,not in Custodes,ConocoPhilips,ConocoPhillips,ConocoPhilips,ConocoPhillips,
+debugging-02,reviewed version,Exhibit 7!C27,1,not in Custodes,Encanna,Encana,Encanna,Encana,
+debugging-02,reviewed version,Exhibit 9!N23,3,not in Custodes,'=(N20-N18)/(#REF!+N20-N18),,#REF!,,
+debugging-02,reviewed version,Merger Model!C78,1,not in Custodes,'=C74+C75+C68+C69-C76-C77,'=C74+C75+C68+C69-C76-C77-C66*C67,96506.5551503373,66752.85515033723,
+debugging-02,reviewed version,Merger Model!E29,1,in Custodes,'=+E18+E23-E25-E26,'=+E18+E23-E25-E26-C10*C11,104719.90666599,74966.2066659901,"02_03, 02_07"
+debugging-02,reviewed version,Merger Model!E57,1,in Custodes,'=E46+E51-E53-E54,'=E46+E51-E53-E54-C38*C39,104719.90666599,85556.5066659901,"02_03, 02_07"
+debugging-02,reviewed version,Merger Model!I31,1,not in Custodes,'=I29-I18,'=I29+H10*H11-I18,2561.31879626756,9996.935637104089,
+debugging-02,reviewed version,Merger Model!J29,1,not in Custodes,'=J18+J23-J26,'=J18+J23-J26-H10*H11,282379.442716585,274184.5677165836,
+debugging-02,reviewed version,Synergies!B10,2,not in Custodes,(x) Shares Oustanding (in millions),(x) Shares Outstanding (in millions),(x) Shares Oustanding (in millions),(x) Shares Outstanding (in millions),
+debugging-02,reviewed version,Synergies!B15,2,not in Custodes,(x) Shares Oustanding (Millions),(x) Shares Outstanding (Millions),(x) Shares Oustanding (Millions),(x) Shares Outstanding (Millions),
+debugging-02,reviewed version,Synergies!B62,1,not in Custodes,OXY & APC - 04/29/19 Revised Proposal Synergies Gains Analysis,OXY & APC - 04/24/19 Revised Proposal Synergies Gains Analysis,OXY & APC - 04/29/19 Revised Proposal Synergies Gains Analysis,OXY & APC - 04/24/19 Revised Proposal Synergies Gains Analysis,
+debugging-02,reviewed version,Synergies!B68,1,not in Custodes,(x) Shares Oustanding (Millions),(x) Shares Outstanding (Millions),(x) Shares Oustanding (Millions),(x) Shares Outstanding (Millions),
+debugging-02,reviewed version,Synergies!B73,1,not in Custodes,(x) Shares Oustanding (Millions),(x) Shares Outstanding (Millions),(x) Shares Oustanding (Millions),(x) Shares Outstanding (Millions),
+debugging-02,reviewed version,Synergies!Q11,1,in Custodes,'='Exhibit 3'!$D$14,'='Exhibit 8b'!$D$7,65,125.9899978637695,"02_03, 02_06, 02_10"
+debugging-02,reviewed version,Synergies!Q17,1,in Custodes,'=Q11*Q15,'=+Q15*Q16,32779.5,8194.875,"02_03, 02_06, 02_07, 02_08, 02_10"
+debugging-02,reviewed version,WACC!F17,1,in Custodes,Net Income to Commmon,Net Income to Common,Net Income to Commmon,Net Income to Common,02_07
+debugging-02,reviewed version,WACC!G13,7,in Custodes,'=G12+G7,'=G8+G7,27360,38525.512,02_08
+debugging-02,reviewed version,WACC!J6,1,not in Custodes,Conoco Phillips,ConocoPhillips,Conoco Phillips,ConocoPhillips,
+debugging-03,Custodes,Ex 10 - Forecast Assumptions !B35,1,same,"Depreciation and amotization per company restaurant, in millions of dollars","Depreciation and amortization per company restaurant, in millions of dollars","Depreciation and amotization per company restaurant, in millions of dollars","Depreciation and amortization per company restaurant, in millions of dollars","03_05, 03_08"
+debugging-03,Custodes,LBO!H31,1,same,(S in millions),($ in millions),(S in millions),($ in millions),"03_05, 03_07, 03_08, 03_10"
+debugging-03,Custodes,LBO!J31,5,same,"'=TEXT(J$1,""#"")&""E""","'=TEXT(J$1,""#"")&""P""",2018E,2018P,"03_05, 03_06, 03_07, 03_08"
+debugging-03,Custodes,LBO!J37,4,kept original,'=+J36*-J20,"'=MIN(-J36,0.3*J13)*J20",31.045,22.057883839875,"03_06, 03_09"
+debugging-03,Custodes,LBO!J37,4,kept original,'=+J36*-J20,"'=+MIN(-J36,30%*J13)*J20",31.045,22.057883839875,03_10
+debugging-03,Custodes,LBO!N37,1,kept original,'=+N36*-N20,"'=MIN(-N36,0.3*N17)*N20",24.8777325752025,17.8738000964865,"03_06, 03_09"
+debugging-03,Custodes,LBO!N37,1,kept original,'=+N36*-N20,"'=+MIN(-N36,30%*N17)*N20",24.8777325752025,17.8738000964865,03_10
+debugging-03,reviewed version,Ex 10 - Forecast Assumptions !B35,1,in Custodes,"Depreciation and amotization per company restaurant, in millions of dollars","Depreciation and amortization per company restaurant, in millions of dollars","Depreciation and amotization per company restaurant, in millions of dollars","Depreciation and amortization per company restaurant, in millions of dollars","03_05, 03_08"
+debugging-03,reviewed version,Ex 13 - Transaction Comps!G10,1,not in Custodes,18.5×,18.5,18.5×,18.5,
+debugging-03,reviewed version,Ex 13 - Transaction Comps!G11,1,not in Custodes,10.8×,10.8,10.8×,10.8,
+debugging-03,reviewed version,Ex 13 - Transaction Comps!G12,1,not in Custodes,6.8×,6.8,6.8×,6.8,
+debugging-03,reviewed version,Ex 13 - Transaction Comps!G13,1,not in Custodes,11.0×,11,11.0×,11,
+debugging-03,reviewed version,Ex 13 - Transaction Comps!G15,1,not in Custodes,20.6×,20.6,20.6×,20.6,
+debugging-03,reviewed version,Ex 13 - Transaction Comps!G16,1,not in Custodes,19.0×,19,19.0×,19,
+debugging-03,reviewed version,Ex 13 - Transaction Comps!G17,1,not in Custodes,8.7×,8.7,8.7×,8.7,
+debugging-03,reviewed version,Ex 13 - Transaction Comps!G18,1,not in Custodes,14.3×,14.3,14.3×,14.3,
+debugging-03,reviewed version,Ex 13 - Transaction Comps!G19,1,not in Custodes,9.0×,9,9.0×,9,
+debugging-03,reviewed version,Ex 13 - Transaction Comps!G20,1,not in Custodes,9.2×,9.2,9.2×,9.2,
+debugging-03,reviewed version,Ex 13 - Transaction Comps!G21,1,not in Custodes,7.9×,7.9,7.9×,7.9,
+debugging-03,reviewed version,Ex 13 - Transaction Comps!G22,1,not in Custodes,7.5×,7.5,7.5×,7.5,
+debugging-03,reviewed version,Ex 13 - Transaction Comps!G23,1,not in Custodes,8.3×,8.3,8.3×,8.3,
+debugging-03,reviewed version,Ex 13 - Transaction Comps!G24,1,not in Custodes,11.0×,11,11.0×,11,
+debugging-03,reviewed version,Ex 13 - Transaction Comps!G25,1,not in Custodes,15.0×,15,15.0×,15,
+debugging-03,reviewed version,Ex 13 - Transaction Comps!G26,1,not in Custodes,8.7×,8.7,8.7×,8.7,
+debugging-03,reviewed version,Ex 13 - Transaction Comps!G27,1,not in Custodes,7.6×,7.6,7.6×,7.6,
+debugging-03,reviewed version,Ex 13 - Transaction Comps!G28,1,not in Custodes,6.5×,6.5,6.5×,6.5,
+debugging-03,reviewed version,Ex 13 - Transaction Comps!G9,1,not in Custodes,7.9×,7.9,7.9×,7.9,
+debugging-03,reviewed version,Ex 9 - Perf Metrics!F117,2,not in Custodes,2017,,2017,,
+debugging-03,reviewed version,LBO!H31,1,in Custodes,(S in millions),($ in millions),(S in millions),($ in millions),"03_05, 03_07, 03_08, 03_10"
+debugging-03,reviewed version,LBO!J31,5,in Custodes,"'=TEXT(J$1,""#"")&""E""","'=TEXT(J$1,""#"")&""P""",2018E,2018P,"03_05, 03_06, 03_07, 03_08"
+debugging-04,Custodes,DCF!C29,1,kept original,'=-'Balance Sheet'!I55,0,6.889,0,"04_06, 04_07"
+debugging-04,Custodes,Income Statement!J26,1,same,"'=-'PP&E, Debt, NWC'!E73","'=-'PP&E, Debt, NWC'!D73",-108.243085614738,-161.996818046479,"04_01, 04_03, 04_05, 04_06, 04_07, 04_08, 04_09, 04_10"
+debugging-04,Custodes,Line Item Metrics!C27,6,same,'=('Balance Sheet'!C32+'Balance Sheet'!C38+'Balance Sheet'!C39)/'Balance Sheet'!C58,'=('Balance Sheet'!D32+'Balance Sheet'!D38+'Balance Sheet'!D39)/'Balance Sheet'!D58,0.466200623100889,0.558677902329127,"04_05, 04_06"
+debugging-04,Custodes,Line Item Metrics!C27,6,same,'=('Balance Sheet'!C32+'Balance Sheet'!C38+'Balance Sheet'!C39)/'Balance Sheet'!C58,'=('Balance Sheet'!D32+'Balance Sheet'!D38+'Balance Sheet'!D39+'Balance Sheet'!D40+'Balance Sheet'!D41)/'Balance Sheet'!D58,0.466200623100889,0.558677902329127,04_09
+debugging-04,Custodes,Line Item Metrics!H24,1,same,'=H14/AVERAGE('Balance Sheet'!H27:J27),'=H14/AVERAGE('Balance Sheet'!H27:I27),0.0242910611322512,0.0289635293575212,"04_01, 04_05, 04_06, 04_08, 04_09, 04_10"
+debugging-04,Custodes,Line Item Metrics!H35,2,same,'='Balance Sheet'!J22/'Line Item Metrics'!H12,'='Balance Sheet'!I22/'Line Item Metrics'!H12,0.570066174701258,0.576941626264202,"04_01, 04_05, 04_06, 04_08, 04_09, 04_10"
+debugging-04,Custodes,Line Item Metrics!I24,1,same,'=I14/AVERAGE('Balance Sheet'!J27:K27),'=I14/AVERAGE('Balance Sheet'!I27:J27),0.0213167352194506,0.00568397583026187,"04_01, 04_05, 04_06, 04_08, 04_09, 04_10"
+debugging-04,Custodes,Line Item Metrics!I27,1,same,'=('Balance Sheet'!J32+'Balance Sheet'!J38+'Balance Sheet'!J39)/'Balance Sheet'!J58,'=('Balance Sheet'!J32+'Balance Sheet'!J38+'Balance Sheet'!J39+'Balance Sheet'!J40+'Balance Sheet'!J41)/'Balance Sheet'!J58,0,2.0980638022805,"04_08, 04_09"
+debugging-04,Custodes,"PP&E, Debt, NWC!C81",9,same,'='Balance Sheet'!C17,'='Balance Sheet'!D17,124.92,129.727,"04_01, 04_03, 04_05, 04_06, 04_07, 04_08, 04_09, 04_10"
+debugging-04,Custodes,"PP&E, Debt, NWC!C82",18,same,'='Balance Sheet'!C29,'='Balance Sheet'!D29,53.321,62.92,"04_01, 04_03, 04_05, 04_06, 04_07, 04_08, 04_09, 04_10"
+debugging-04,Custodes,"PP&E, Debt, NWC!D65",5,same,'='Income Statement'!I11,'='Income Statement'!J11,Historical,1,"04_03, 04_06, 04_07, 04_08, 04_09, 04_10"
+debugging-04,Custodes,Returns!B3,1,same,Fiscal Year,Period,Fiscal Year,Period,04_08
+debugging-04,Custodes,Returns!B4,1,same,Period,Fiscal Year,Period,Fiscal Year,04_08
+debugging-04,Custodes,Sources & Uses!E13,1,kept original,'=-'Balance Sheet'!I55,0,6.889,0,04_06
+debugging-04,reviewed version,Balance Sheet!B18,1,not in Custodes,"Deferred Tax Assets, Current.","Deferred Tax Assets, Current","Deferred Tax Assets, Current.","Deferred Tax Assets, Current",
+debugging-04,reviewed version,Balance Sheet!B30,1,not in Custodes,Accrued Expenses.,Accrued Expenses,Accrued Expenses.,Accrued Expenses,
+debugging-04,reviewed version,Balance Sheet!B31,1,not in Custodes,Curr. Port. Of Cap. Leases,Curr. Port. of Cap. Leases,Curr. Port. Of Cap. Leases,Curr. Port. of Cap. Leases,
+debugging-04,reviewed version,Balance Sheet!B32,1,not in Custodes,Curr. Port of LT Debt,Curr. Port. of LT Debt,Curr. Port of LT Debt,Curr. Port. of LT Debt,
+debugging-04,reviewed version,Balance Sheet!B48,1,not in Custodes,"Def. Stock, Convertible","Pref. Stock, Convertible","Def. Stock, Convertible","Pref. Stock, Convertible",
+debugging-04,reviewed version,Balance Sheet!B55,1,not in Custodes,Comprehensive Income. And Other,Comprehensive Income and Other,Comprehensive Income. And Other,Comprehensive Income and Other,
+debugging-04,reviewed version,Cash Flow Statement!B7,1,not in Custodes,E: (2019-2024),'=Summary!H15,E: (2019-2024),H: (2014-2020)  E: (2021-2025),
+debugging-04,reviewed version,DCF!B21,1,not in Custodes,Terminal Value (Using FCF 2023),Terminal Value (Using FCF 2025),Terminal Value (Using FCF 2023),Terminal Value (Using FCF 2025),
+debugging-04,reviewed version,Income Statement!J26,1,in Custodes,"'=-'PP&E, Debt, NWC'!E73","'=-'PP&E, Debt, NWC'!D73",-108.243085614738,-161.99681804647864,"04_01, 04_03, 04_05, 04_06, 04_07, 04_08, 04_09, 04_10"
+debugging-04,reviewed version,Line Item Metrics!C27,6,in Custodes,'=('Balance Sheet'!C32+'Balance Sheet'!C38+'Balance Sheet'!C39)/'Balance Sheet'!C58,'=('Balance Sheet'!D31+'Balance Sheet'!D32+'Balance Sheet'!D38+'Balance Sheet'!D39+'Balance Sheet'!D40+'Balance Sheet'!D41)/'Balance Sheet'!D58,0.466200623100889,0.5586779023291267,"04_05, 04_06, 04_09"
+debugging-04,reviewed version,Line Item Metrics!H24,1,in Custodes,'=H14/AVERAGE('Balance Sheet'!H27:J27),'=H14/AVERAGE('Balance Sheet'!H27:I27),0.0242910611322512,0.028963529357521216,"04_01, 04_05, 04_06, 04_08, 04_09, 04_10"
+debugging-04,reviewed version,Line Item Metrics!H35,2,in Custodes,'='Balance Sheet'!J22/'Line Item Metrics'!H12,'='Balance Sheet'!I22/'Line Item Metrics'!H12,0.570066174701258,0.5769416262642019,"04_01, 04_05, 04_06, 04_08, 04_09, 04_10"
+debugging-04,reviewed version,Line Item Metrics!I24,1,in Custodes,'=I14/AVERAGE('Balance Sheet'!J27:K27),'=I14/AVERAGE('Balance Sheet'!I27:J27),0.0213167352194506,0.005683975830261851,"04_01, 04_05, 04_06, 04_08, 04_09, 04_10"
+debugging-04,reviewed version,Line Item Metrics!I27,1,in Custodes,'=('Balance Sheet'!J32+'Balance Sheet'!J38+'Balance Sheet'!J39)/'Balance Sheet'!J58,'=('Balance Sheet'!J31+'Balance Sheet'!J32+'Balance Sheet'!J38+'Balance Sheet'!J39+'Balance Sheet'!J40+'Balance Sheet'!J41)/'Balance Sheet'!J58,0,2.098063802280501,"04_08, 04_09"
+debugging-04,reviewed version,"PP&E, Debt, NWC!C81",9,in Custodes,'='Balance Sheet'!C17,'='Balance Sheet'!D17,124.92,129.727,"04_01, 04_03, 04_05, 04_06, 04_07, 04_08, 04_09, 04_10"
+debugging-04,reviewed version,"PP&E, Debt, NWC!C82",18,in Custodes,'='Balance Sheet'!C29,'='Balance Sheet'!D29,53.321,62.92,"04_01, 04_03, 04_05, 04_06, 04_07, 04_08, 04_09, 04_10"
+debugging-04,reviewed version,"PP&E, Debt, NWC!D65",5,in Custodes,'='Income Statement'!I11,'='Income Statement'!J11,Historical,1,"04_03, 04_06, 04_07, 04_08, 04_09, 04_10"
+debugging-04,reviewed version,Returns!B3,1,in Custodes,Fiscal Year,Period,Fiscal Year,Period,04_08
+debugging-04,reviewed version,Returns!B4,1,in Custodes,Period,Fiscal Year,Period,Fiscal Year,04_08
+debugging-04,reviewed version,WACC!B16,1,not in Custodes,Market Risk Premium (2008-2018),Market Risk Premium (2009-2019),Market Risk Premium (2008-2018),Market Risk Premium (2009-2019),
+debugging-04,reviewed version,WACC!B33,1,not in Custodes,Basic Chares Outstanding,Basic Shares Outstanding,Basic Chares Outstanding,Basic Shares Outstanding,
+debugging-05,Custodes,Model!E59,10,same,"'=SUM(E51:E53,E55,E57)","'=SUM(E51,E53,E55,E57)",245.121412232908,137.738,"05_01, 05_03, 05_05, 05_06, 05_07, 05_08, 05_09, 05_10"
+debugging-05,Custodes,Model!Q12,1,same,'25E-'30A,'25E-'30E,'25E-'30A,'25E-'30E,05_09
+debugging-05,reviewed version,Financial Performance!D2,1,not in Custodes,C&E,E&C,C&E,E&C,
+debugging-05,reviewed version,Model!E59,10,in Custodes,"'=SUM(E51:E53,E55,E57)","'=SUM(E51,E53,E55,E57)",245.121412232908,137.738,"05_01, 05_03, 05_05, 05_06, 05_07, 05_08, 05_09, 05_10"
+debugging-05,reviewed version,Model!Q12,1,in Custodes,'25E-'30A,'25E-'30E,'25E-'30A,'25E-'30E,05_09
+debugging-06,Custodes,DCF!E23,1,different,'=(E4*E6-'Operating Model'!S35)/('Operating Model'!S35+DCF!E6),'=(E4*E6-'Operating Model'!S32)/('Operating Model'!S32+DCF!E6),0.139506663504938,0.0757743938311253,06_10
+debugging-06,Custodes,DCF!J23,1,same,'=J7/'Operating Model'!S23,'=J6/'Operating Model'!S23,1.58026186462104,6.19600558078988,06_10
+debugging-06,Custodes,Operating Model!F20,1,kept original,'='IS Ann'!C28,'='IS Ann'!C29,2.2,'-,06_06
+debugging-06,Custodes,Operating Model!H29,2,same,'='CFS Ann'!D19,'='CFS Ann'!D21,175.5,179.9,06_08
+debugging-06,Custodes,Operating Model!J34,1,kept original,'=0.75/2,0.75,0.375,0.75,06_10
+debugging-06,Custodes,PTA!R22,1,same,'=SUM('Operating Model'!O35:X35),'=SUM('Operating Model'!J35:S35),585.12173222009,643.672266535808,"06_01, 06_09, 06_10"
+debugging-06,Custodes,Revenue Build!AC41,2,same,"'=rri(5,W41,AA41)","'=_xlfn.RRI(5,W41,AA41)",#NAME?,0.3797296614612149,"06_01, 06_03, 06_05, 06_09"
+debugging-06,Custodes,Supporting Schedules!E63,1,same,273.201145487667,276.867812154333,273.201145487667,276.867812154333,"06_01, 06_08, 06_10"
+debugging-06,Custodes,Supporting Schedules!E65,1,same,287.44705470105,284.396192307874,287.44705470105,284.396192307874,"06_01, 06_08, 06_10"
+debugging-06,Custodes,Supporting Schedules!E66,1,same,295.602440067199,289.506313821072,295.602440067199,289.506313821072,"06_01, 06_08, 06_10"
+debugging-06,Custodes,Supporting Schedules!E67,1,same,305.51257863365,295.394463671833,305.51257863365,295.394463671833,"06_01, 06_08, 06_10"
+debugging-06,Custodes,Supporting Schedules!E68,1,same,316.587423422272,301.959354868545,316.587423422272,301.959354868545,"06_01, 06_08, 06_10"
+debugging-06,Custodes,Supporting Schedules!E69,1,same,327.945121226592,309.104286353427,327.945121226592,309.104286353427,"06_01, 06_08, 06_10"
+debugging-06,Custodes,Supporting Schedules!E70,1,same,339.987350289609,316.680460885102,339.987350289609,316.680460885102,"06_01, 06_08, 06_10"
+debugging-06,Custodes,Supporting Schedules!H118,2,kept original,"'=SUM(H112,H117)","'=SUM(H112,H116,H117)",201.4,254.9,06_01
+debugging-06,Custodes,Supporting Schedules!H118,2,kept original,"'=SUM(H112,H117)","'=SUM(H112,H116:H117)",201.4,254.9,06_06
+debugging-06,Custodes,Supporting Schedules!L61,36,same,"'=IF(YEAR(L$9)<$B61,0,IF(YEAR(L$9)=$B61,L$49/$E$57/2,K$49/$E$57))","'=IF(YEAR(L$9)<$B61,0,IF(YEAR(L$9)=$B61,L$49/$E$57/2,HLOOKUP($B61,$J$46:$S$49,4,FALSE)/$E$57))",1.33333333333333,5.0,06_01
+debugging-06,Custodes,Supporting Schedules!L61,8,same,"'=IF(YEAR(L$9)<$B61,0,IF(YEAR(L$9)=$B61,L$49/$E$57/2,K$49/$E$57))","'=IF(YEAR(L$9)<$B61,0,IF(YEAR(L$9)=$B61,L$49/$E$57/2,$J$49/$E$57))",1.33333333333333,5,"06_08, 06_10"
+debugging-06,Custodes,Supporting Schedules!M62,7,same,"'=IF(YEAR(M$9)<$B62,0,IF(YEAR(M$9)=$B62,M$49/$E$57/2,L$49/$E$57))","'=IF(YEAR(M$9)<$B62,0,IF(YEAR(M$9)=$B62,M$49/$E$57/2,$K$49/$E$57))",2.45562430866667,1.33333333333333,"06_08, 06_10"
+debugging-06,Custodes,Supporting Schedules!N101,1,kept original,"'=SUM(N94,N95)",'=SUM(J101:M101),0,47.1,06_06
+debugging-06,Custodes,Supporting Schedules!N63,6,same,"'=IF(YEAR(N$9)<$B63,0,IF(YEAR(N$9)=$B63,N$49/$E$57/2,M$49/$E$57))","'=IF(YEAR(N$9)<$B63,0,IF(YEAR(N$9)=$B63,N$49/$E$57/2,$L$49/$E$57))",3.946606678392,2.45562430866667,"06_08, 06_10"
+debugging-06,Custodes,Supporting Schedules!O64,5,same,"'=IF(YEAR(O$9)<$B64,0,IF(YEAR(O$9)=$B64,O$49/$E$57/2,N$49/$E$57))","'=IF(YEAR(O$9)<$B64,0,IF(YEAR(O$9)=$B64,O$49/$E$57/2,$M$49/$E$57))",4.70792264162976,3.946606678392,"06_08, 06_10"
+debugging-06,Custodes,Supporting Schedules!O76,11,same,'=$AD$75*($AD$79-O80)/($AD$79-$AD$76),'=$AD$75*($AD$79-O77)/($AD$79-$AD$76),14.928,16.794,"06_01, 06_06, 06_09"
+debugging-06,Custodes,Supporting Schedules!P65,4,same,"'=IF(YEAR(P$9)<$B65,0,IF(YEAR(P$9)=$B65,P$49/$E$57/2,O$49/$E$57))","'=IF(YEAR(P$9)<$B65,0,IF(YEAR(P$9)=$B65,P$49/$E$57/2,$N$49/$E$57))",5.51232038476789,4.70792264162976,"06_08, 06_10"
+debugging-06,Custodes,Supporting Schedules!Q66,3,same,"'=IF(YEAR(Q$9)<$B66,0,IF(YEAR(Q$9)=$B66,Q$49/$E$57/2,P$49/$E$57))","'=IF(YEAR(Q$9)<$B66,0,IF(YEAR(Q$9)=$B66,Q$49/$E$57/2,$O$49/$E$57))",6.26397931675278,5.51232038476789,"06_08, 06_10"
+debugging-06,Custodes,Supporting Schedules!R67,2,same,"'=IF(YEAR(R$9)<$B67,0,IF(YEAR(R$9)=$B67,R$49/$E$57/2,Q$49/$E$57))","'=IF(YEAR(R$9)<$B67,0,IF(YEAR(R$9)=$B67,R$49/$E$57/2,$P$49/$E$57))",6.86580307667253,6.26397931675278,"06_08, 06_10"
+debugging-06,Custodes,Supporting Schedules!S68,1,same,"'=IF(YEAR(S$9)<$B68,0,IF(YEAR(S$9)=$B68,S$49/$E$57/2,R$49/$E$57))","'=IF(YEAR(S$9)<$B68,0,IF(YEAR(S$9)=$B68,S$49/$E$57/2,$Q$49/$E$57))",7.42405989309025,6.86580307667254,"06_08, 06_10"
+debugging-06,reviewed version,Comps + Beta!E31,1,not in Custodes,Probability of disress,Probability of distress,Probability of disress,Probability of distress,
+debugging-06,reviewed version,DCF!B20,2,not in Custodes,Price At Issunace,Price At Issuance,Price At Issunace,Price At Issuance,
+debugging-06,reviewed version,DCF!E23,1,not in Custodes,'=(E4*E6-'Operating Model'!S35)/('Operating Model'!S35+DCF!E6),'=(E4*E6-'Operating Model'!S32)/('Operating Model'!S32+E6),0.139506663504938,0.08355957422829945,
+debugging-06,reviewed version,DCF!J23,1,in Custodes,'=J7/'Operating Model'!S23,'=J6/'Operating Model'!S23,1.58026186462104,5.840050928581886,06_10
+debugging-06,reviewed version,DCF!J6,1,not in Custodes,'='Operating Model'!S32*(1+DCF!J5)/(DCF!J4-DCF!J5),'='Operating Model'!S32*(1+J5)/(J4-J5),3952.51906024644,3679.43626762164,
+debugging-06,reviewed version,Operating Model!B7,1,not in Custodes,(-) COGS exlc. D&A,(-) COGS excl. D&A,(-) COGS exlc. D&A,(-) COGS excl. D&A,
+debugging-06,reviewed version,Operating Model!F29,4,in Custodes,'='CFS Ann'!B19,'='CFS Ann'!B21,104.2,109.3,06_08
+debugging-06,reviewed version,Operating Model!M39,1,not in Custodes,"Theres only 1 analyst covering this stock, which makes sell-side unreliable","There's only 1 analyst covering this stock, which makes sell-side unreliable","Theres only 1 analyst covering this stock, which makes sell-side unreliable","There's only 1 analyst covering this stock, which makes sell-side unreliable",
+debugging-06,reviewed version,PTA!R22,1,in Custodes,'=SUM('Operating Model'!O35:X35),'=SUM('Operating Model'!J35:S35),585.12173222009,525.0106236986965,"06_01, 06_09, 06_10"
+debugging-06,reviewed version,Revenue Build!AC41,2,in Custodes,"'=rri(5,W41,AA41)","'=_xlfn.RRI(5,W41,AA41)",#NAME?,0.3797296614612149,"06_01, 06_03, 06_05, 06_09"
+debugging-06,reviewed version,Revenue Build!W11,1,not in Custodes,apparently 2b in potential rev per year form mohawk fab,apparently 2b in potential rev per year from mohawk fab,apparently 2b in potential rev per year form mohawk fab,apparently 2b in potential rev per year from mohawk fab,
+debugging-06,reviewed version,Revenue Build!W14,1,not in Custodes,assumptions here will be based on mohawk valley ramp and durham windown -> use disclosed mohawk valley revenue datapoints,assumptions here will be based on mohawk valley ramp and durham wind-down -> use disclosed mohawk valley revenue datapoints,assumptions here will be based on mohawk valley ramp and durham windown -> use disclosed mohawk valley revenue datapoints,assumptions here will be based on mohawk valley ramp and durham wind-down -> use disclosed mohawk valley revenue datapoints,
+debugging-06,reviewed version,Revenue Build!W36,1,not in Custodes,Swtich from single period to muti period ,Switch from single period to multi period ,Swtich from single period to muti period ,Switch from single period to multi period ,
+debugging-06,reviewed version,Revenue Build!W46,1,not in Custodes,tro to find a better way to split up materials products,try to find a better way to split up materials products,tro to find a better way to split up materials products,try to find a better way to split up materials products,
+debugging-06,reviewed version,Supporting Schedules!AA76,1,not in Custodes,MV Baseline Underutilization,MV Baseline Utilization,MV Baseline Underutilization,MV Baseline Utilization,
+debugging-06,reviewed version,Supporting Schedules!AA77,1,not in Custodes,SC Baseline ,SC Baseline Underutilization,SC Baseline ,SC Baseline Underutilization,
+debugging-06,reviewed version,Supporting Schedules!AA78,1,not in Custodes,SC Baseline ,SC Baseline Utilization,SC Baseline ,SC Baseline Utilization,
+debugging-06,reviewed version,Supporting Schedules!AF94,1,not in Custodes,baseline utilization * (70%-U)/(70%-baseuline utilization %),baseline utilization * (70%-U)/(70%-baseline utilization %),baseline utilization * (70%-U)/(70%-baseuline utilization %),baseline utilization * (70%-U)/(70%-baseline utilization %),
+debugging-06,reviewed version,Supporting Schedules!AF96,1,not in Custodes,"for SC ramp, quarterlt utilization should increase by 5-10% points per quarter, reflecting mohawks stepup","for SC ramp, quarterly utilization should increase by 5-10% points per quarter, reflecting mohawks stepup","for SC ramp, quarterlt utilization should increase by 5-10% points per quarter, reflecting mohawks stepup","for SC ramp, quarterly utilization should increase by 5-10% points per quarter, reflecting mohawks stepup",
+debugging-06,reviewed version,Supporting Schedules!E63,1,in Custodes,273.201145487667,276.8678121543333,273.201145487667,276.8678121543333,"06_01, 06_08, 06_10"
+debugging-06,reviewed version,Supporting Schedules!E65,1,in Custodes,287.44705470105,284.39619230787355,287.44705470105,284.39619230787355,"06_01, 06_08, 06_10"
+debugging-06,reviewed version,Supporting Schedules!E66,1,in Custodes,295.602440067199,289.50631382107235,295.602440067199,289.50631382107235,"06_01, 06_08, 06_10"
+debugging-06,reviewed version,Supporting Schedules!E67,1,in Custodes,305.51257863365,295.3944636718326,305.51257863365,295.3944636718326,"06_01, 06_08, 06_10"
+debugging-06,reviewed version,Supporting Schedules!E68,1,in Custodes,316.587423422272,301.95935486854535,316.587423422272,301.95935486854535,"06_01, 06_08, 06_10"
+debugging-06,reviewed version,Supporting Schedules!E69,1,in Custodes,327.945121226592,309.1042863534267,327.945121226592,309.1042863534267,"06_01, 06_08, 06_10"
+debugging-06,reviewed version,Supporting Schedules!E70,1,in Custodes,339.987350289609,316.68046088510147,339.987350289609,316.68046088510147,"06_01, 06_08, 06_10"
+debugging-06,reviewed version,Supporting Schedules!F111,1,not in Custodes,,-32.3,,-32.3,
+debugging-06,reviewed version,Supporting Schedules!I101,1,not in Custodes,,"'=SUM(I94,I95)",,34.3,
+debugging-06,reviewed version,Supporting Schedules!K93,3,not in Custodes,34.0189090909091,'=O86,34.0189090909091,35.88490909090909,
+debugging-06,reviewed version,Supporting Schedules!K96,3,not in Custodes,'=K98*(801-'IS Q'!$F$18)/3,'=K98*('Revenue Build'!$J$33-'IS Q'!$F$18)/3,100.7,112.9135,
+debugging-06,reviewed version,Supporting Schedules!L61,36,in Custodes,"'=IF(YEAR(L$9)<$B61,0,IF(YEAR(L$9)=$B61,L$49/$E$57/2,K$49/$E$57))","'=IF(YEAR(L$9)<$B61,0,IF(YEAR(L$9)=$B61,L$49/$E$57/2,INDEX($J$49:$S$49,MATCH($B61,$J$46:$S$46,0))/$E$57))",1.33333333333333,5,"06_01, 06_08, 06_10"
+debugging-06,reviewed version,Supporting Schedules!N94,1,not in Custodes,,'=SUM(J94:M94),,18.1,
+debugging-06,reviewed version,Supporting Schedules!N95,1,not in Custodes,,'=SUM(J95:M95),,29,
+debugging-06,reviewed version,Supporting Schedules!O76,11,in Custodes,'=$AD$75*($AD$79-O80)/($AD$79-$AD$76),'=$AD$75*($AD$79-O77)/($AD$79-$AD$76),14.928,16.794000000000004,"06_01, 06_06, 06_09"
+debugging-06,reviewed version,Supporting Schedules!U19,1,not in Custodes,"check back to see why DIO increased so heavily, prob would be goot to not straightline this","check back to see why DIO increased so heavily, prob would be good to not straightline this","check back to see why DIO increased so heavily, prob would be goot to not straightline this","check back to see why DIO increased so heavily, prob would be good to not straightline this",
+debugging-06,reviewed version,WACC!F19,1,not in Custodes,'=MEDIAN('Comps + Beta'!F38:F43),'=MEDIAN('Comps + Beta'!F39:F43),0.220192468600822,0.16175243720887691,
+debugging-07,Custodes,DCF Model!C57,1,same,Automovile and Travel,Automobile and Travel,Automovile and Travel,Automobile and Travel,07_03
+debugging-07,Custodes,DCF Model!D85,3,same,'='BS & CF'!E10,'='BS & CF'!E9,120,480,"07_03, 07_05, 07_06, 07_07, 07_08, 07_09, 07_10"
+debugging-07,Custodes,DCF Model!F22,1,kept original,501,'=-E27,501,534,07_05
+debugging-07,Custodes,DCF Model!O32,1,kept original,'=(8/12),'=(7/12),0.666666666666667,0.583333333333333,07_10
+debugging-07,Custodes,Equity Returns!B97,1,same,"'=IF(A97<=$D$10, PPMT($C$92, $A97, $C$93, -$C$94)*7/12, 0)","'=IF(A97<=$D$10, PPMT($C$92, $A97, $C$93, -$C$94), 0)",3672.58663020282,6295.8627946334,07_10
+debugging-07,Custodes,Equity Returns!C97,1,same,"'=IF(A97<=$D$10, IPMT($C$92, $A97, $C$93, -$C$94)*7/12, 0)","'=IF(A97<=$D$10, IPMT($C$92, $A97, $C$93, -$C$94), 0)",70098.4375,120168.75,07_10
+debugging-07,Custodes,Equity Returns!H70,2,same,"'=RATE(5, 0, -$D$36, H68)","'=RATE(5, 0, -$I$36, H68)",0.0514991129600874,0.0885511875022317,"07_05, 07_06, 07_08, 07_09, 07_10"
+debugging-07,Custodes,Equity Returns!H82,3,same,'=H81*(1+$D$12)^$D$10-1,'=H81*(1+$D$12)^$D$10-H81,660461.9705216,210962.9705216,"07_01, 07_03, 07_05, 07_06, 07_07, 07_08, 07_09, 07_10"
+debugging-07,Custodes,Equity Returns!H86,2,same,"'=IFERROR(RATE(5, 0, -$D$35, H84), ""Negative IRR"")","'=IFERROR(RATE(5, 0, -$I$35, H84), ""Negative IRR"")",0.239305703729429,0.245544322514951,"07_05, 07_06, 07_08, 07_09, 07_10"
+debugging-07,Custodes,Margin Analysis!C22,1,same,5682000,5862000,5682000,5862000,"07_08, 07_10"
+debugging-07,Custodes,Margin Analysis!C25,3,same,'=(SUM(C22:C24))*1000,'=SUM(C22:C24),6140000000,6140000,"07_03, 07_06, 07_09"
+debugging-07,Custodes,Margin Analysis!C25,3,same,'=(SUM(C22:C24))*1000,'=(SUM(C22:C24)),6140000000,6140000,"07_05, 07_08, 07_10"
+debugging-07,reviewed version,DCF Model!C57,1,in Custodes,Automovile and Travel,Automobile and Travel,Automovile and Travel,Automobile and Travel,07_03
+debugging-07,reviewed version,DCF Model!D85,3,in Custodes,'='BS & CF'!E10,'='BS & CF'!E9,120,480,"07_03, 07_05, 07_06, 07_07, 07_08, 07_09, 07_10"
+debugging-07,reviewed version,Equity Returns!B12,1,not in Custodes,Preferrence Rate on Equity,Preference Rate on Equity,Preferrence Rate on Equity,Preference Rate on Equity,
+debugging-07,reviewed version,Equity Returns!B28,2,not in Custodes,Mutliple,Multiple,Mutliple,Multiple,
+debugging-07,reviewed version,Equity Returns!B49,2,not in Custodes,Total Debt Oustanding,Total Debt Outstanding,Total Debt Oustanding,Total Debt Outstanding,
+debugging-07,reviewed version,Equity Returns!B97,1,in Custodes,"'=IF(A97<=$D$10, PPMT($C$92, $A97, $C$93, -$C$94)*7/12, 0)","'=IF(A97<=$D$10, PPMT($C$92, $A97, $C$93, -$C$94), 0)",3672.58663020282,6295.862794633391,07_10
+debugging-07,reviewed version,Equity Returns!C97,1,in Custodes,"'=IF(A97<=$D$10, IPMT($C$92, $A97, $C$93, -$C$94)*7/12, 0)","'=IF(A97<=$D$10, IPMT($C$92, $A97, $C$93, -$C$94), 0)",70098.4375,120168.75,07_10
+debugging-07,reviewed version,Equity Returns!H70,2,in Custodes,"'=RATE(5, 0, -$D$36, H68)","'=RATE(5, 0, -$I$36, H68)",0.0514991129600874,0.08855118750226083,"07_05, 07_06, 07_08, 07_09, 07_10"
+debugging-07,reviewed version,Equity Returns!H82,3,in Custodes,'=H81*(1+$D$12)^$D$10-1,'=H81*(1+$D$12)^$D$10-H81,660461.9705216,210962.9705216001,"07_01, 07_03, 07_05, 07_06, 07_07, 07_08, 07_09, 07_10"
+debugging-07,reviewed version,Equity Returns!H86,2,in Custodes,"'=IFERROR(RATE(5, 0, -$D$35, H84), ""Negative IRR"")","'=IFERROR(RATE(5, 0, -$I$35, H84), ""Negative IRR"")",0.239305703729429,0.24554432251495073,"07_05, 07_06, 07_08, 07_09, 07_10"
+debugging-07,reviewed version,LBO & Lenders!Q39,1,not in Custodes,NOPAT (EBIT * (1-Tax Rate),NOPAT (EBIT * (1-Tax Rate)),NOPAT (EBIT * (1-Tax Rate),NOPAT (EBIT * (1-Tax Rate)),
+debugging-07,reviewed version,Margin Analysis!B36,1,not in Custodes,Recurring Indiviudal Sales (1/3 of Online Sales),Recurring Individual Sales (1/3 of Online Sales),Recurring Indiviudal Sales (1/3 of Online Sales),Recurring Individual Sales (1/3 of Online Sales),
+debugging-07,reviewed version,Margin Analysis!B37,1,not in Custodes,Recurring Indiviudal Sales Dollars (1/3 of Online Sales),Recurring Individual Sales Dollars (1/3 of Online Sales),Recurring Indiviudal Sales Dollars (1/3 of Online Sales),Recurring Individual Sales Dollars (1/3 of Online Sales),
+debugging-07,reviewed version,Margin Analysis!C22,1,in Custodes,5682000,5862000,5682000,5862000,"07_08, 07_10"
+debugging-07,reviewed version,Margin Analysis!C25,3,in Custodes,'=(SUM(C22:C24))*1000,'=(SUM(C22:C24)),6140000000,6320000,"07_03, 07_05, 07_06, 07_08, 07_09, 07_10"
+debugging-08,Custodes,Comps + WACC!G5,1,same,17.63,0.1763,17.63,0.1763,08_03
+debugging-08,Custodes,Operating Model + DCF!C111,2,kept original,'=C110/(1+$C$98)^5,'=C110/(1+$C$98)^6,68240.4049898322,62229.0932505565,"08_03, 08_07, 08_08, 08_10"
+debugging-08,Custodes,Operating Model + DCF!C138,1,kept original,'=C137/(1+C98)^5,'=C137/(1+C98)^6,68896.8526599617,62827.7143062886,"08_07, 08_08"
+debugging-08,Custodes,Operating Model + DCF!C36,6,same,'='IS Annual'!C75,'=CFS!E4,0,70.248,"08_01, 08_07, 08_10"
+debugging-08,Custodes,Operating Model + DCF!C36,6,same,'='IS Annual'!C75,'='CFS'!E4,0,70.248,"08_03, 08_06"
+debugging-08,Custodes,Operating Model + DCF!C90,1,kept original,-0.3,0.3,-0.3,0.3,"08_01, 08_03, 08_05, 08_06, 08_07, 08_08, 08_09, 08_10"
+debugging-08,Custodes,Operating Model + DCF!F28,12,same,'=F20-F26,'=F20-F23-F26,91.7359999999997,52.5539999999996,08_01
+debugging-08,Custodes,Operating Model + DCF!I36,4,different,'='IS Quarters'!E69,'='IS Quarters'!G69,7.3,8.9,08_06
+debugging-08,Custodes,Operating Model + DCF!I62,4,same,'='IS Quarters'!E69,'=-'Key Stats'!G21,7.3,6.151,"08_03, 08_06, 08_08, 08_09"
+debugging-08,Custodes,Operating Model + DCF!I62,4,different,'='IS Quarters'!E69,'=-'Key Stats'!G46,7.3,25.652,08_07
+debugging-08,Custodes,Operating Model + DCF!K12,2,same,'=K47,'=K11/K4,0,0.342132767653658,"08_01, 08_10"
+debugging-08,Custodes,Operating Model + DCF!K15,2,same,'=K53,'=K14/K4,0,0.505131508731378,"08_01, 08_10"
+debugging-08,Custodes,Operating Model + DCF!K9,2,same,'=K41,'=K8/K4,0,0.838083283457997,"08_01, 08_10"
+debugging-08,Custodes,Operating Model + DCF!M27,1,same,'=M26/M7,'=M26/M4,-0.0332479932413329,-0.00570474894656189,"08_01, 08_05, 08_08, 08_09, 08_10"
+debugging-08,Custodes,Operating Model + DCF!R72,1,kept original,"'=AVERAGE(M72,H72,E72:G72)","'=AVERAGE(M72,H72,C72:G72)",45.3649833304893,39.5780239272727,"08_05, 08_09"
+debugging-08,Custodes,Operating Model + DCF!R81,1,kept original,"'=AVERAGE(M81,H81)","'=AVERAGE(M81,H81,C81:G81)",0.294441418650656,0.225279127829588,08_05
+debugging-08,Custodes,Operating Model + DCF!R84,1,same,'=R847-M83,'=R83-M83,-29.6129999999999,-113.905852275882,"08_01, 08_03, 08_05, 08_06, 08_07, 08_09, 08_10"
+debugging-08,Custodes,Revenue Build!A17,1,kept original,FY 2024 Annual,,FY 2024 Annual,,08_03
+debugging-08,Custodes,Revenue Build!J8,1,same,264.758,274.758,264.758,274.758,"08_08, 08_09"
+debugging-08,Custodes,Revenue Build!L21,1,same,24,2024,24,2024,08_01
+debugging-08,reviewed version,Comps + WACC!B2,1,not in Custodes,Revenue Build,Comps + WACC,Revenue Build,Comps + WACC,
+debugging-08,reviewed version,Comps + WACC!C34,1,not in Custodes,'='Operating Model + DCF'!M23/BS!L54,'='IS Annual'!I19/BS!L54,0.0687657831069984,0.025690252084021842,
+debugging-08,reviewed version,Comps + WACC!G5,1,in Custodes,17.63,0.1763,17.63,0.1763,08_03
+debugging-08,reviewed version,Operating Model + DCF!C102,1,not in Custodes,'=SUM(C100:H100),'=SUM(D100:H100),2725.72883376226,3290.164498437866,
+debugging-08,reviewed version,Operating Model + DCF!C36,6,in Custodes,'='IS Annual'!C75,'=CFS!E4,0,70.248,"08_01, 08_03, 08_06, 08_07, 08_10"
+debugging-08,reviewed version,Operating Model + DCF!C97,6,not in Custodes,1,0,1,0,
+debugging-08,reviewed version,Operating Model + DCF!D23,2,not in Custodes,0,'='IS Annual'!D19,0,7.702,
+debugging-08,reviewed version,Operating Model + DCF!D28,19,in Custodes,'=D20-D26,'=D20-D23-D26,32.0610000000001,24.359000000000073,08_01
+debugging-08,reviewed version,Operating Model + DCF!I23,1,not in Custodes,'='IS Quarters 2'!D24:G24,'='IS Quarters'!G18:J18,21.246,-21.246,
+debugging-08,reviewed version,Operating Model + DCF!I26,3,not in Custodes,"'=SUM('IS Quarters 2'!D31,'IS Quarters 2'!D27)","'=-SUM('IS Quarters 2'!D31,'IS Quarters 2'!D27)",-19.4,19.4,
+debugging-08,reviewed version,Operating Model + DCF!I36,4,not in Custodes,'='IS Quarters'!E69,'='IS Quarters'!G58-'IS Quarters'!G61,7.3,22.826999999999998,
+debugging-08,reviewed version,Operating Model + DCF!I62,4,in Custodes,'='IS Quarters'!E69,'=-'Key Stats'!G21,7.3,6.151,"08_03, 08_06, 08_08, 08_09"
+debugging-08,reviewed version,Operating Model + DCF!J23,3,not in Custodes,18.295,-18.295,18.295,-18.295,
+debugging-08,reviewed version,Operating Model + DCF!K12,2,in Custodes,'=K47,'=K11/K4,0,0.34213276765365785,"08_01, 08_10"
+debugging-08,reviewed version,Operating Model + DCF!K15,2,in Custodes,'=K53,'=K14/K4,0,0.5051315087313779,"08_01, 08_10"
+debugging-08,reviewed version,Operating Model + DCF!K9,2,in Custodes,'=K41,'=K8/K4,0,0.8380832834579971,"08_01, 08_10"
+debugging-08,reviewed version,Operating Model + DCF!L26,1,not in Custodes,"'=SUM('IS Quarters 2'!G31,'IS Quarters 2'!G27)","'=-SUM('IS Quarters 2'!G31,'IS Quarters 2'!G27,'IS Quarters 2'!G26)",12.448,7.951999999999998,
+debugging-08,reviewed version,Operating Model + DCF!M27,1,in Custodes,'=M26/M7,'=M26/M4,-0.0332479932413329,0.009616313833287569,"08_01, 08_05, 08_08, 08_09, 08_10"
+debugging-08,reviewed version,Operating Model + DCF!R84,1,in Custodes,'=R847-M83,'=R83-M83,-29.6129999999999,-113.90585227588258,"08_01, 08_03, 08_05, 08_06, 08_07, 08_09, 08_10"
+debugging-08,reviewed version,Revenue Build!B28,1,not in Custodes,Cloud Revene Cases,Cloud Revenue Cases,Cloud Revene Cases,Cloud Revenue Cases,
+debugging-08,reviewed version,Revenue Build!J8,1,in Custodes,264.758,274.758,264.758,274.758,"08_08, 08_09"
+debugging-08,reviewed version,Revenue Build!L21,1,in Custodes,24,2024,24,2024,08_01
+debugging-09,Custodes,LBO!B175,1,kept original,Total Interest,Cash Interest,Total Interest,Cash Interest,09_03
+debugging-09,Custodes,LBO!B178,1,kept original,Cash Interest,Interest Income,Cash Interest,Interest Income,09_03
+debugging-09,Custodes,LBO!G74,5,kept original,"'=-MIN(G81,G82)","'=-MAX(MIN(G81,G82),0)",23.59786,0,09_08
+debugging-09,reviewed version,LBO!B17,1,not in Custodes,"'=+B35&"" Committment""","'=+B35&"" Commitment""",Revolver Committment,Revolver Commitment,
+debugging-09,reviewed version,LBO!B78,1,not in Custodes,,(-) NOL Utilised,,(-) NOL Utilised,
+debugging-09,reviewed version,LBO!B80,1,not in Custodes,,NOL Balance,,NOL Balance,
+debugging-09,reviewed version,LBO!F80,1,not in Custodes,,'=NOL,,300,
+debugging-09,reviewed version,LBO!G80,8,not in Custodes,,'=F80+G78,,300,
+debugging-09,reviewed version,LBO!G81,5,not in Custodes,"'=+IFERROR(IF(G71<=$Q$81,G73,G66)*$D$81,0)","'=+IFERROR(MAX(0,IF(G71<=$Q$81,G73,G66))*$D$81,0)",-23.59786,0,
+debugging-09,reviewed version,LBO!G96,8,not in Custodes,'=SUM(G176:G177),'=SUM(G176:G177)-G75,4.98594768571429,263.44548101904763,
+debugging-09,reviewed version,LBO!H163,14,not in Custodes,'=-H162/$N$12,"'=-H162/MAX($N$12-COLUMNS($G$1:H$1)+1,1)",-1.10244339183674,-1.2861839571428586,
+debugging-09,reviewed version,LBO!L78,3,not in Custodes,,"'=-MIN(MAX(L77,0),$N$20,K80)",,-6.200539030187144,
+debugging-09,reviewed version,LBO!L79,3,not in Custodes,"'=MAX(L77*tax_rate,0)","'=MAX((L77+L78)*tax_rate,0)",1.55013475754679,0,
+debugging-09,reviewed version,LBO!N177,1,not in Custodes,'=+M177,"'=+MAX(0,MIN(M177,SUM($W$38:$W$39)-SUM($G177:M177)))",2.74270428571429,0,
+debugging-10,Custodes,Model!D169,1,same,'='FY2024A (CF)'!O37/Mil,'=-'FY2024A (CF)'!O37/Mil,-1.80978586,1.80978586,"10_06, 10_08"
+debugging-10,Custodes,Model!H43,1,same,0.1,"'=SUM($F43,G43)",0.1,0.19736124,10_03
+debugging-10,Custodes,P&L Summary!B28,1,same,(+) Add'l Corp. / Payrol Syn.,(+) Add'l Corp. / Payroll Syn.,(+) Add'l Corp. / Payrol Syn.,(+) Add'l Corp. / Payroll Syn.,10_07
+debugging-10,reviewed version,4-Wall Analysis!BM803,9,not in Custodes,'=(BM802/BL802)-1,"'=IFERROR((BM802/BL802)-1,""NA"")",#DIV/0!,NA,
+debugging-10,reviewed version,4-Wall Analysis!BN1373,1,not in Custodes,1H',1H,1H',1H,
+debugging-10,reviewed version,4-Wall Analysis!BP408,1,not in Custodes,'=BP1381,'=BP1381,#DIV/0!,NA,
+debugging-10,reviewed version,4-Wall Analysis!CN10,1,not in Custodes,'=BL804,'=BN804,6.58597597,5.52261922,
+debugging-10,reviewed version,4-Wall Analysis!CN11,1,not in Custodes,'=BL876,'=BN876,6.64764985,6.07791433,
+debugging-10,reviewed version,4-Wall Analysis!CN12,1,not in Custodes,'=BL948,'=BN948,6.16252158,5.666577859999999,
+debugging-10,reviewed version,4-Wall Analysis!CN13,1,not in Custodes,'=BL1020,'=BN1020,5.85741394,5.67050092,
+debugging-10,reviewed version,4-Wall Analysis!CN14,1,not in Custodes,'=BL1092,'=BN1092,4.75574675,4.61270362,
+debugging-10,reviewed version,4-Wall Analysis!CN15,1,not in Custodes,'=BL1164,'=BN1164,5.82754716,6.152047139999999,
+debugging-10,reviewed version,4-Wall Analysis!CN16,1,not in Custodes,'=BL1236,'=BN1236,5.11283433,5.536873100000001,
+debugging-10,reviewed version,4-Wall Analysis!CN17,1,not in Custodes,'=BL1308,'=BN1308,12.28616365,13.44131089,
+debugging-10,reviewed version,4-Wall Analysis!CN5,1,not in Custodes,'=BL444,'=BN444,7.69668619,7.85709564,
+debugging-10,reviewed version,4-Wall Analysis!CN6,1,not in Custodes,'=BL516,'=BN516,10.66839231,10.860241850000001,
+debugging-10,reviewed version,4-Wall Analysis!CN7,1,not in Custodes,'=BL588,'=BN588,10.35267911,10.73714814,
+debugging-10,reviewed version,4-Wall Analysis!D510,1,not in Custodes,Q,R,Q,R,
+debugging-10,reviewed version,FY2023A (CF)!B48,1,not in Custodes,Cash flows related to financing activites,Cash flows related to financing activities,Cash flows related to financing activites,Cash flows related to financing activities,
+debugging-10,reviewed version,FY2024A (CF)!B48,1,not in Custodes,Cash flows related to financing activites,Cash flows related to financing activities,Cash flows related to financing activites,Cash flows related to financing activities,
+debugging-10,reviewed version,FY2024A (CF)!L14,1,not in Custodes,December,January,December,January,
+debugging-10,reviewed version,FY2024A (Earnings)!C5,12,not in Custodes,'=#REF!,2023-04-23 00:00:00,#REF!,2023-04-23 00:00:00,
+debugging-10,reviewed version,FY2025A (CF)!B48,1,not in Custodes,Cash flows related to financing activites,Cash flows related to financing activities,Cash flows related to financing activites,Cash flows related to financing activities,
+debugging-10,reviewed version,FY2026A (YTD CF)!B48,1,not in Custodes,Cash flows related to financing activites,Cash flows related to financing activities,Cash flows related to financing activites,Cash flows related to financing activities,
+debugging-10,reviewed version,FY2026B (CF)!B40,1,not in Custodes,Cash flows related to financing activites,Cash flows related to financing activities,Cash flows related to financing activites,Cash flows related to financing activities,
+debugging-10,reviewed version,FY2027P (CF)!B40,1,not in Custodes,Cash flows related to financing activites,Cash flows related to financing activities,Cash flows related to financing activites,Cash flows related to financing activities,
+debugging-10,reviewed version,FY2027P (Earnings)!A1,1,not in Custodes,'=#REF!,,#REF!,,
+debugging-10,reviewed version,FY2027P (IS)!K33,4,not in Custodes,'=#REF!,,#REF!,,
+debugging-10,reviewed version,FY2028P (CF)!B40,1,not in Custodes,Cash flows related to financing activites,Cash flows related to financing activities,Cash flows related to financing activites,Cash flows related to financing activities,
+debugging-10,reviewed version,FY2028P (IS)!A3,1,not in Custodes,'=#REF!,STATEMENT OF STORE INCOME - BUDGET F2028,#REF!,STATEMENT OF STORE INCOME - BUDGET F2028,
+debugging-10,reviewed version,FY2028P (IS)!A4,1,not in Custodes,'=#REF!,"FOR THE TWELVE MONTH PERIOD ENDING MARCH 26, 2028",#REF!,"FOR THE TWELVE MONTH PERIOD ENDING MARCH 26, 2028",
+debugging-10,reviewed version,FY2028P (IS)!C33,12,not in Custodes,'=#REF!,,#REF!,,
+debugging-10,reviewed version,FY2028P (IS)!C9,2,not in Custodes,'=#REF!,2027,#REF!,2027,
+debugging-10,reviewed version,Model!AE41,1,not in Custodes,'=(1+AE42)*SUM('FY2025A (IS)'!C10:H10)/Mil,'=(1+AE42)*SUM('FY2025A (IS)'!I10:N10)/Mil,70.6357715475,63.331955317500004,
+debugging-10,reviewed version,Model!AF168,1,not in Custodes,'=F171,'=E171,8.80789716,12.63590714,
+debugging-10,reviewed version,Model!AL26,3,not in Custodes,"'=IF(AL25>$D11,$AK26*$D11,0)","'=IF(AL25>$D11,$AK26*$D11,0)",0.05,#VALUE!,
+debugging-10,reviewed version,Model!AL27,3,not in Custodes,"'=-IF(AL26<=0,0,($AK26/(1+$AK26))*SUM(AL25:AL26))","'=-IF(AL26<=0,0,($AK26/(1+$AK26))*SUM(AL25:AL26))",-0.378911330175033,#VALUE!,
+debugging-10,reviewed version,Model!AV20,1,not in Custodes,"'=IF($C$2=3,$R31,AV20)","'=IF($C$2=3,$R31,AV20)",0,#REF!,
+debugging-10,reviewed version,Model!AV21,1,not in Custodes,"'=IF($C$2=3,$R30,AV21)","'=IF($C$2=3,$R30,AV21)",0,#REF!,
+debugging-10,reviewed version,Model!AV22,1,not in Custodes,"'=IF($C$2=3,$AL31,AV22)","'=IF($C$2=3,$AL31,AV22)",0,#REF!,
+debugging-10,reviewed version,Model!AV23,1,not in Custodes,"'=IF($C$2=3,$AL30,AV23)","'=IF($C$2=3,$AL30,AV23)",0,#REF!,
+debugging-10,reviewed version,Model!AV25,1,not in Custodes,"'=IF($C$2=3,$AL22,AV25)",'=AL22,0,0.2,
+debugging-10,reviewed version,Model!AV27,1,not in Custodes,"'=IF($C$2=3,$R22,AV27)",'=R22,0,8,
+debugging-10,reviewed version,Model!AV37,3,not in Custodes,'=(AV23*$D11)-$D11,'=(AV23*$D11)-$D11,-1,#VALUE!,
+debugging-10,reviewed version,Model!AW20,1,not in Custodes,"'=IF($C$2=1,$S31,AW20)","'=IF($C$2=1,$S31,AW20)",1.09082965120389,#VALUE!,
+debugging-10,reviewed version,Model!AW21,1,not in Custodes,"'=IF($C$2=1,$S30,AW21)","'=IF($C$2=1,$S30,AW21)",39.9570348283625,#VALUE!,
+debugging-10,reviewed version,Model!AW22,1,not in Custodes,"'=IF($C$2=1,$AM31,AW22)","'=IF($C$2=1,$AM31,AW22)",1.16769265293402,#VALUE!,
+debugging-10,reviewed version,Model!AW23,1,not in Custodes,"'=IF($C$2=1,$AM30,AW23)","'=IF($C$2=1,$AM30,AW23)",47.8617449547338,#VALUE!,
+debugging-10,reviewed version,Model!AW39,1,not in Custodes,"'=SUMPRODUCT(AV38:AX38,AV22:AX22)/SUM(AV38:AX38)","'=SUMPRODUCT(AV38:AX38,AV22:AX22)/SUM(AV38:AX38)",0.817384857053815,#VALUE!,
+debugging-10,reviewed version,Model!AW40,1,not in Custodes,"'=SUMPRODUCT(AV38:AX38,AV23:AX23)/SUM(AV38:AX38)","'=SUMPRODUCT(AV38:AX38,AV23:AX23)/SUM(AV38:AX38)",33.5032214683136,#VALUE!,
+debugging-10,reviewed version,Model!AW41,1,not in Custodes,'=AV38*AV37+AW38*AW37+AX38*AX37,'=AV38*AV37+AW38*AW37+AX38*AX37,32.5032214683136,#VALUE!,
+debugging-10,reviewed version,Model!AX20,1,not in Custodes,"'=IF($C$2=2,$S31,AX20)","'=IF($C$2=2,$S31,AX20)",0,#REF!,
+debugging-10,reviewed version,Model!AX21,1,not in Custodes,"'=IF($C$2=2,$S30,AX21)","'=IF($C$2=2,$S30,AX21)",0,#REF!,
+debugging-10,reviewed version,Model!AX22,1,not in Custodes,"'=IF($C$2=2,$AM31,AX22)","'=IF($C$2=2,$AM31,AX22)",0,#REF!,
+debugging-10,reviewed version,Model!AX23,1,not in Custodes,"'=IF($C$2=2,$AM30,AX23)","'=IF($C$2=2,$AM30,AX23)",0,#REF!,
+debugging-10,reviewed version,Model!AX25,1,not in Custodes,"'=IF($C$2=2,$AM22,AX25)",'=AM22,0,0.4,
+debugging-10,reviewed version,Model!AX27,1,not in Custodes,"'=IF($C$2=2,$S22,AX27)",'=S22,0,10,
+debugging-10,reviewed version,Model!B102,1,not in Custodes,(+) Add'l Corp. / Payrol Syn.,(+) Add'l Corp. / Payroll Syn.,(+) Add'l Corp. / Payrol Syn.,(+) Add'l Corp. / Payroll Syn.,
+debugging-10,reviewed version,Model!D169,1,in Custodes,'='FY2024A (CF)'!O37/Mil,'=-'FY2024A (CF)'!O37/Mil,-1.80978586,1.80978586,"10_06, 10_08"
+debugging-10,reviewed version,Model!G41,1,not in Custodes,'=(1+G42)*SUM('FY2025A (IS)'!C10:H10)/Mil,'=(1+G42)*SUM('FY2025A (IS)'!I10:N10)/Mil,70.6357715475,63.331955317500004,
+debugging-10,reviewed version,Model!H168,1,not in Custodes,'=F171,'=E171,8.80789716,12.63590714,
+debugging-10,reviewed version,Model!H43,1,in Custodes,0.1,"'=SUM($F43,G43)",0.1,0.19736124,10_03
+debugging-10,reviewed version,Model!I118,4,not in Custodes,'=-I213,'=I212,-0.16,-0.04,
+debugging-10,reviewed version,Model!I121,5,not in Custodes,"'=-SUM(-I183,I197,I199:I200,I207)","'=-SUM(-I183,I197,I199:I200,I207)",-3.00406239978358,#VALUE!,
+debugging-10,reviewed version,Model!I122,5,not in Custodes,'=I119+I121,'=I119+I121,-6.02436451745355,#VALUE!,
+debugging-10,reviewed version,Model!I123,15,not in Custodes,'=(I122/I$48),'=(I122/I$48),-0.0339668801595752,#VALUE!,
+debugging-10,reviewed version,Model!I124,5,not in Custodes,'=-I125*I122,'=-I125*I122,1.50609144011125,#VALUE!,
+debugging-10,reviewed version,Model!I126,5,not in Custodes,'=I122+I124,'=I122+I124,-4.5182730773423,#VALUE!,
+debugging-10,reviewed version,Model!I141,5,not in Custodes,'=I126,'=I126,-4.5182730773423,#VALUE!,
+debugging-10,reviewed version,Model!I146,5,not in Custodes,'=SUM(I141:I145),'=SUM(I141:I145),1.96070379341113,#VALUE!,
+debugging-10,reviewed version,Model!I181,5,not in Custodes,'=I146+I194+I195+I205,'=I146+I194+I195+I205,-1.11199721465366,#VALUE!,
+debugging-10,reviewed version,Model!I182,10,not in Custodes,'=SUM(I180:I181),'=SUM(I180:I181),-0.111997214653663,#VALUE!,
+debugging-10,reviewed version,Model!I183,5,not in Custodes,"'=$H183*AVERAGE(I180,I182)","'=$H183*AVERAGE(I180,I182)",0.00444000771177449,#VALUE!,
+debugging-10,reviewed version,Model!I186,5,not in Custodes,"'=SUM(I196,I206)","'=SUM(I196,I206)",24.3085989919352,#VALUE!,
+debugging-10,reviewed version,Model!I187,5,not in Custodes,'=I186/I106,'=I186/I106,2.38979393544291,#VALUE!,
+debugging-10,reviewed version,Model!I188,5,not in Custodes,"'=SUM(I196,I206,-I182)","'=SUM(I196,I206,-I182)",24.4205962065889,#VALUE!,
+debugging-10,reviewed version,Model!I189,5,not in Custodes,'=I188/I$106,'=I188/I$106,2.4008044533446,#VALUE!,
+debugging-10,reviewed version,Model!I190,5,not in Custodes,'=I119/-I121,'=I119/-I121,-1.00540591896079,#VALUE!,
+debugging-10,reviewed version,Model!I194,5,not in Custodes,"'=MAX(0,MIN(-I146,H198))","'=MAX(0,MIN(-I146,H198))",0,#VALUE!,
+debugging-10,reviewed version,Model!I195,5,not in Custodes,"'=IF($H201=0,0,MIN(MAX((-I193+-I194),-(I146+I194+(I$182-$K$11))),0))","'=IF($H201=0,0,MIN(MAX((-I193+-I194),-(I146+I194+(I$182-$K$11))),0))",-3.0727010080648,#VALUE!,
+debugging-10,reviewed version,Model!I197,5,not in Custodes,"'=($H197+I$177)*AVERAGE(I193,I196)","'=($H197+I$177)*AVERAGE(I193,I196)",2.58449494959676,#VALUE!,
+debugging-10,reviewed version,Model!I198,5,not in Custodes,"'=IF($H198-I196<0,0,$H198-I196)","'=IF($H198-I196<0,0,$H198-I196)",24.1971570351138,#VALUE!,
+debugging-10,reviewed version,Model!I199,5,not in Custodes,'=$H199*I198,'=$H199*I198,0.181478677763353,#VALUE!,
+debugging-10,reviewed version,Model!I205,5,not in Custodes,"'=IF($H208=0,0,MIN(MAX(-I204,-(I146+I194+I195+(I$182-$K$11))),0))","'=IF($H208=0,0,MIN(MAX(-I204,-(I146+I194+I195+(I$182-$K$11))),0))",0,#VALUE!,
+debugging-10,reviewed version,Model!I207,5,not in Custodes,"'=($H207+I$177)*AVERAGE(I204,I206)","'=($H207+I$177)*AVERAGE(I204,I206)",0,#VALUE!,
+debugging-10,reviewed version,Model!J180,8,not in Custodes,'=I182,'=I182,-0.111997214653663,#VALUE!,
+debugging-10,reviewed version,Model!J193,4,not in Custodes,'=I196,'=I196,24.3085989919352,#VALUE!,
+debugging-10,reviewed version,Model!O41,1,not in Custodes,'=(1+O42)*SUM('FY2025A (IS)'!C10:H10)/Mil,'=(1+O42)*SUM('FY2025A (IS)'!I10:N10)/Mil,70.6357715475,63.331955317500004,
+debugging-10,reviewed version,Model!O44,1,not in Custodes,33.2264555784245,'=O43/(SUM('FY2025A (IS)'!I11:N11)/Mil)-1,33.2264555784245,0.7113227789212266,
+debugging-10,reviewed version,Model!P168,1,not in Custodes,'=F171,'=E171,8.80789716,12.63590714,
+debugging-10,reviewed version,Model!P234,3,not in Custodes,'=(O234+$F$234)/1000000,'=O234+$F$234,3.8608926e-07,0.38608926,
+debugging-10,reviewed version,Model!Q88,5,not in Custodes,-13,'=-Q304,-13,-13.850148462600002,
+debugging-10,reviewed version,Model!R24,6,not in Custodes,'=-$M188,'=-$M188,-34.390556335119,#VALUE!,
+debugging-10,reviewed version,Model!R25,6,not in Custodes,"'=MAX(0,SUM(R23:R24))","'=MAX(0,SUM(R23:R24))",26.6457979888007,#VALUE!,
+debugging-10,reviewed version,Model!R26,3,not in Custodes,"'=IF(R25>$D11,$Q26*$D11,0)","'=IF(R25>$D11,$Q26*$D11,0)",0.05,#VALUE!,
+debugging-10,reviewed version,Model!R27,3,not in Custodes,"'=-IF(R26<=0,0,($Q26/(1+$Q26))*SUM(R25:R26))","'=-IF(R26<=0,0,($Q26/(1+$Q26))*SUM(R25:R26))",-1.27122847565718,#VALUE!,
+debugging-10,reviewed version,Model!R28,11,not in Custodes,'=SUM(R25:R27),'=SUM(R25:R27),25.4245695131435,#VALUE!,
+debugging-10,reviewed version,Model!R30,6,not in Custodes,'=R28/$D11,'=R28/$D11,25.4245695131435,#VALUE!,
+debugging-10,reviewed version,Model!R31,6,not in Custodes,'=R30^(1/R20)-1,'=R30^(1/R20)-1,0.910076325072305,#VALUE!,
+debugging-10,reviewed version,Model!W42,1,not in Custodes,-0.201849498527982,-0.10980205490479211,-0.201849498527982,-0.10980205490479211,
+debugging-10,reviewed version,Model!W44,1,not in Custodes,166.258506429354,'=W43/(SUM('FY2025A (IS)'!I11:N11)/Mil)-1,166.258506429354,0.7113227789212266,
+debugging-10,reviewed version,Model!X168,1,not in Custodes,'=F171,'=E171,8.80789716,12.63590714,
+debugging-10,reviewed version,Model!X20,1,not in Custodes,"'=TEXT(R$30,""0.0x;(0.0x)"")","'=TEXT(R$30,""0.0x;(0.0x)"")",25.4x,#VALUE!,
+debugging-10,reviewed version,Model!X26,1,not in Custodes,"'=TEXT(AL$30,""0.0x;(0.0x)"")","'=TEXT(AL$30,""0.0x;(0.0x)"")",7.6x,#VALUE!,
+debugging-10,reviewed version,P&L Summary!B27,1,not in Custodes,Memo: Rent % of Administrative,Memo: Credit Card Charges % of Administrative,Memo: Rent % of Administrative,Memo: Credit Card Charges % of Administrative,
+debugging-10,reviewed version,P&L Summary!B28,1,in Custodes,(+) Add'l Corp. / Payrol Syn.,(+) Add'l Corp. / Payroll Syn.,(+) Add'l Corp. / Payrol Syn.,(+) Add'l Corp. / Payroll Syn.,10_07
+debugging-10,reviewed version,P&L Summary!G40,5,not in Custodes,'=Model!I146,'=Model!I146,1.96070379341113,#VALUE!,
+debugging-10,reviewed version,P&L Summary!G41,5,not in Custodes,'=G40/G$32,'=G40/G$32,0.192758045671344,#VALUE!,
+debugging-10,reviewed version,P&L Summary!N38,1,not in Custodes,'=(J38/F38)^(1/4)-1,"'=IFERROR((J38/F38)^(1/4)-1,""NM"")",-0.591998958055567,NM,
+debugging-10,reviewed version,P&L Summary!R7,6,not in Custodes,'=Model!R30,'=Model!R30,25.4245695131435,#VALUE!,
+debugging-10,reviewed version,Rollup!A61,1,not in Custodes,EBTIDA Margin,EBITDA Margin,EBTIDA Margin,EBITDA Margin,
+debugging-10,reviewed version,Rollup!K7,1,not in Custodes,`,,`,,
+debugging-10,reviewed version,Rollup!L1,1,not in Custodes,Stablized Revenue,Stabilized Revenue,Stablized Revenue,Stabilized Revenue,
+debugging-10,reviewed version,Rollup!L2,1,not in Custodes,Stablized EBITDA,Stabilized EBITDA,Stablized EBITDA,Stabilized EBITDA,
+financial-model-01,Custodes,Revenue Drivers!I138,1,kept original,'='Key Assumptions'!D9,0.00153691620609951,0.02,0.00153691620609951,01_01
+financial-model-01,reviewed version,Client Files>>!A1,1,not in Custodes,v,Closing Stock,v,Closing Stock,
+financial-model-01,reviewed version,Fixed Assets Schedule!B11,1,not in Custodes,Annual Maintenance Capex (% of revenue),Annual Maintenance Capex (% of Total Operating Revenue),Annual Maintenance Capex (% of revenue),Annual Maintenance Capex (% of Total Operating Revenue),
+financial-model-02,Custodes,BS schedules!E27,2,kept original,"'=((D25+E25)/2/'IS,BS,CF'!F22)*-1","'=('IS,BS,CF'!F86/'IS,BS,CF'!F22)*-1",0.175751506742055,0.160490999496643,02_03
+financial-model-02,Custodes,BS schedules!H10,3,kept original,'=AVERAGE(D10:G10),'=AVERAGE(E10:G10),0.146577336846391,0.142344450579872,02_03
+financial-model-04,Custodes,Ratio_Analysis !F25,10,same,'=+(Financials!F95+Financials!F90)/Financials!F87,'=+(Financials!F95+Financials!F90)/Financials!F103,0.27420586948299,0.5833201855416364,04_03
+financial-model-04,reviewed version,Financials!F30,3,not in Custodes,"'=-F29/AVERAGE((G90+G95),(F90+F95))","'=-F29/AVERAGE((E90+E95),(F90+F95))",0.0406562481288546,0.03688363186984804,
+financial-model-04,reviewed version,Financials!K25,5,not in Custodes,'=K35-K29,'=(K35-K29)/(1+K34),15793.6276030543,15449.293673832673,
+financial-model-04,reviewed version,Ratio_Analysis !F25,10,in Custodes,'=+(Financials!F95+Financials!F90)/Financials!F87,'=+(Financials!F95+Financials!F90)/Financials!F103,0.27420586948299,0.5833201855416364,04_03
+financial-model-04,reviewed version,Ratio_Analysis !F26,10,not in Custodes,'=+(Financials!F95+Financials!F90)/(Financials!F87+Financials!F95+Financials!F90),'=+(Financials!F95+Financials!F90)/(Financials!F103+Financials!F95+Financials!F90),0.215197462239166,0.36841580803954005,
+financial-model-06,Custodes,Ratio Analysis!M7,11,kept original,'='Income Statement'!N19/'Income Statement'!M19-1,NM,0.0117689844393263,NM,06_03
+financial-model-06,Custodes,Ratio Analysis!X7,48,kept original,'='Income Statement'!Y19/'Income Statement'!X19-1,'='Income Statement'!Y19/'Income Statement'!M19-1,0.153640118577652,0.317423594648538,06_03
+financial-model-06,reviewed version,DCF!L15,1,not in Custodes,Sensitivity Table - Equity Value USD in millions),Sensitivity Table - Equity Value (USD),Sensitivity Table - Equity Value USD in millions),Sensitivity Table - Equity Value (USD),
+financial-model-06,reviewed version,Ratio Analysis!F7,1,not in Custodes,'='Income Statement'!G19/'Historical Data'!F7-1,"'=IFERROR('Income Statement'!G19/'Income Statement'!F19-1,""NM"")",31765.8261457811,NM,
+financial-model-07,Custodes,Cashflow (Monthly)!D79,1,same,"'=XIRR(J66:BG66,J4:BG4)","'=XIRR(J66:BG66,J4:BG4)",#VALUE!,0.29039453394934,"07_01, 07_03, 07_04, 07_05"
+financial-model-07,Custodes,Cashflow (Monthly)!D80,1,kept original,"'=SUMIF(J66:BG66,"">0"")/-SUMIF(J66:BG66,""<0"")","'=SUMIF(J74:BG74,"">0"")/-SUMIF(J74:BG74,""<0"")",0,1.37924400023538,07_03
+financial-model-07,Custodes,Cashflow (Quaterly)!D79,1,same,'='Cashflow (Monthly)'!D79,'='Cashflow (Monthly)'!D79,#VALUE!,0.29039453394934,"07_01, 07_03, 07_04, 07_05"
+financial-model-07,Custodes,Sales Schedule!D18,85,same,"'=_xlfn.xlookup(C18,Inputs!$E$58:$E$68,Inputs!$C$58:$C$68,,-1)","'=_xlfn.XLOOKUP(C18,Inputs!$E$58:$E$68,Inputs!$C$58:$C$68,,-1)",#NAME?,Approval,"07_01, 07_03, 07_04, 07_05"
+financial-model-07,Custodes,Sales Schedule!X18,85,same,'=D18,'=D18,#NAME?,Approval,"07_01, 07_03, 07_04, 07_05"
+financial-model-07,reviewed version,Cashflow (Monthly)!D79,1,in Custodes,"'=XIRR(J66:BG66,J4:BG4)","'=XIRR(J66:BG66,J4:BG4)",#VALUE!,0.290394538640976,"07_01, 07_03, 07_04, 07_05"
+financial-model-07,reviewed version,Cashflow (Quaterly)!D24,1,not in Custodes,'=SUM(D18:D23),'=D23,63.67,6.07,
+financial-model-07,reviewed version,Cashflow (Quaterly)!D79,1,in Custodes,'='Cashflow (Monthly)'!D79,'='Cashflow (Monthly)'!D79,#VALUE!,0.290394538640976,"07_01, 07_03, 07_04, 07_05"
+financial-model-07,reviewed version,Construction Schedule (1)!L3,50,not in Custodes,'=L4-$L$3,'=L4-$L$3,#N/A,2025,
+financial-model-07,reviewed version,Construction Schedule (2)!K3,50,not in Custodes,'=K4-$K$3,'=K4-$K$3,#N/A,2025,
+financial-model-07,reviewed version,Construction Schedule!K3,50,not in Custodes,'=K4-$K$3,'=K4-$K$3,#N/A,0,
+financial-model-07,reviewed version,Sales Schedule!D18,85,in Custodes,"'=_xlfn.xlookup(C18,Inputs!$E$58:$E$68,Inputs!$C$58:$C$68,,-1)","'=_xlfn.XLOOKUP(C18,Inputs!$E$58:$E$68,Inputs!$C$58:$C$68,,-1)",#NAME?,Approval,"07_01, 07_03, 07_04, 07_05"
+financial-model-07,reviewed version,Sales Schedule!E19,84,not in Custodes,"'=IFERROR(VLOOKUP(D19,Inputs!$C$58:$F$68,2,FALSE()),0)","'=IFERROR(VLOOKUP(D19,Inputs!$C$58:$F$68,2,FALSE),0)",0,0.3,
+financial-model-07,reviewed version,Sales Schedule!X18,85,in Custodes,'=D18,'=D18,#NAME?,Approval,"07_01, 07_03, 07_04, 07_05"
+financial-model-08,Custodes,Working Capital!J53,65,kept original,"'=IFERROR((J52/'Income Statement'!P6),"""")/12","'=IFERROR((J52/'Income Statement'!P6),"""")",0.162457054794022,1.9494846575282598,08_01
+financial-model-08,reviewed version,Capex and Debt Assumptions !A120,1,not in Custodes,'=A116+#REF!,,#REF!,,
+financial-model-08,reviewed version,Capex and Debt Assumptions !A60,1,not in Custodes,'=A56+#REF!,,#REF!,,
+financial-model-08,reviewed version,Capex and Debt Assumptions !A94,1,not in Custodes,'=A90+#REF!,,#REF!,,
+financial-model-08,reviewed version,DCF Valuation!C24,1,not in Custodes,'=IRR(C20:K20),"'=XIRR(C17:K17,C6:K6)",0.350153712667172,0.5719165027141573,
+financial-model-08,reviewed version,Ratio Analysis!C21,1,not in Custodes,'='Income Statement'!C54/'Income Statement'!C62,'='Income Statement'!C59/'Income Statement'!C62,-0.489544282736871,-1.5103692662927026,
+financial-model-08,reviewed version,Ratio Analysis!D21,5,not in Custodes,'=('Income Statement'!D54+'Income Statement'!D57)/'Income Statement'!D62,'='Income Statement'!D59/'Income Statement'!D62,4.75983347022191,0.9870043342157799,
+financial-model-09,reviewed version,BB!D6,1,not in Custodes,95.3263512224444,'=Valuation!D92,95.3263512224444,96.39851675698183,
+financial-model-09,reviewed version,Technical Analysis!AR14,3,not in Custodes,"'=_xll.bdh($L$4,AR$11,$L$6,$L$7,""cols=2;rows=3940"")",'=NA(),#NAME?,#N/A,
+financial-model-09,reviewed version,Technical Analysis!K14,1,not in Custodes,"'=_xll.bdh($L$10,$L$5,$L$6,$L$7,""cols=2;rows=3940"")",'=NA(),#NAME?,#N/A,
+financial-model-09,reviewed version,Technical Analysis!O14,1,not in Custodes,"'=_xll.bdh($L$4,$L$5,$L$6,$L$7,""cols=2;rows=3940"")",'=NA(),#NAME?,#N/A,
+financial-model-09,reviewed version,Technical Analysis!W14,1,not in Custodes,"'=_xll.bdh($L$4,""Volume"",$L$6,$L$7,""cols=2;rows=3940"")",'=NA(),#NAME?,#N/A,
+financial-model-10,reviewed version,Technical Analysis!B7,1,not in Custodes,Jesnen's Alpha (1Yr),Jensen's Alpha (1Yr),Jesnen's Alpha (1Yr),Jensen's Alpha (1Yr),
+financial-model-11,Custodes,BG!V32,1,kept original,'=U31+V31,'=V31,-0.731294639999998,-1.10538352,11_05
+financial-model-14,reviewed version,Capex details!B7,1,not in Custodes,'=#REF!,,#REF!,,
+financial-model-14,reviewed version,Profit & Loss!J35,1,not in Custodes,,'=K35,,-0.0836357239255543,
+financial-model-14,reviewed version,Profit & Loss!J36,1,not in Custodes,'=K20/K6,'=J20/J6,0.0489889355217894,0.05491988952558353,
+financial-model-14,reviewed version,Profit & Loss!J37,1,not in Custodes,'=K18/K6,'=J18/J6,0.078018196091557,0.08711893593174953,
+financial-model-14,reviewed version,Profit & Loss!J38,1,not in Custodes,'=K30/K6,'=J30/J6,0.0124757069009191,0.008587417848398605,
+financial-model-14,reviewed version,Profit & Loss!J40,1,not in Custodes,'=(K18-K17)/K6,'=(J18-J17)/J6,0.063181815707815,0.07197205112079728,
+financial-model-15,Custodes,Consol_annual!N111,11,same,'=N84/N99,'=N89/N99,0.0122164048865631,-23.2636595516177,15_04
+financial-model-15,Custodes,Consol_annual!T117,1,same,"'=(T40+T30*0.74)/AVERAGE(S114,T114)","'=(T40+T30*(1-T36))/AVERAGE(S114,T114)",0.15445153654577,0.13457814150379,15_04
+financial-model-15,Custodes,Consol_annual!T118,1,same,"'=(T40+T30*0.74)/AVERAGE(S115,T115)","'=(T40+T30*(1-T36))/AVERAGE(S115,T115)",0.151019517362232,0.131587722802523,15_04
+financial-model-15,Custodes,Consol_annual!T120,1,same,'=T40/AVERAGE(T60),"'=T40/AVERAGE(S60,T60)",0.072792512854659,0.205832513964143,15_04
+financial-model-15,Custodes,Formats!N4,1,same,'=(L4/I4)^(1/3)-1,,0.14716171462448,,15_05
+financial-model-15,Custodes,Formats!N5,1,same,'=(L5/I5)^(1/3)-1,,0.132521449741127,,15_05
+financial-model-15,Custodes,Formats!N7,1,same,'=(I4/E4)^(1/4)-1,,0.243883350261416,,15_05
+financial-model-15,Custodes,Formats!N9,1,same,'=(L9/I9)^(1/3)-1,,0.0673027343518726,,15_05
+financial-model-15,Custodes,IS_BS_CF!AC90,4,same,'=AC89,'=AC89-AC92,29291.92,23273.8512,15_03
+financial-model-15,Custodes,Work Sheet!AB40,26,same,'=AB59+AB76+AB93+AB110+AB127+AB144+AB161,'=AB59+AB76+AB93+AB110+AB127+AB144+AB161+AB178,4702,5002.0,15_02
+financial-model-15,reviewed version,Consol_annual!N111,11,in Custodes,'=N84/N99,'=N89/N99,0.0122164048865631,-23.263659551617668,15_04
+financial-model-15,reviewed version,Consol_annual!T117,1,in Custodes,"'=(T40+T30*0.74)/AVERAGE(S114,T114)","'=(T40+T30*(1-T36))/AVERAGE(S114,T114)",0.15445153654577,0.1345781415037903,15_04
+financial-model-15,reviewed version,Consol_annual!T118,1,in Custodes,"'=(T40+T30*0.74)/AVERAGE(S115,T115)","'=(T40+T30*(1-T36))/AVERAGE(S115,T115)",0.151019517362232,0.13158772280252296,15_04
+financial-model-15,reviewed version,Consol_annual!T120,1,in Custodes,'=T40/AVERAGE(T60),"'=T40/AVERAGE(S60,T60)",0.072792512854659,0.20583251396414276,15_04
+financial-model-15,reviewed version,Formats!B9,1,not in Custodes,'=TODAY(),"'=DATE(2024,1,17)",2026-10-13 00:00:00,2024-01-17 00:00:00,
+financial-model-15,reviewed version,Formats!N4,1,in Custodes,'=(L4/I4)^(1/3)-1,,0.14716171462448,,15_05
+financial-model-15,reviewed version,Formats!N5,1,in Custodes,'=(L5/I5)^(1/3)-1,,0.132521449741127,,15_05
+financial-model-15,reviewed version,Formats!N7,1,in Custodes,'=(I4/E4)^(1/4)-1,,0.243883350261416,,15_05
+financial-model-15,reviewed version,Formats!N9,1,in Custodes,'=(L9/I9)^(1/3)-1,,0.0673027343518726,,15_05
+financial-model-15,reviewed version,IS_BS_CF!AC90,4,in Custodes,'=AC89,'=AC89-AC92,29291.92,23273.851199999997,15_03
+financial-model-15,reviewed version,IS_BS_CF!B158,3,not in Custodes,'=+C26,'=+B26,247.45,209.66,
+financial-model-15,reviewed version,IS_BS_CF!C144,10,not in Custodes,'=C145-C142,'=C142-C145,593,-593,
+financial-model-15,reviewed version,Work Sheet!AB40,26,in Custodes,'=AB59+AB76+AB93+AB110+AB127+AB144+AB161,'=AB59+AB76+AB93+AB110+AB127+AB144+AB161+AB178,4702,5002,15_02
+financial-model-16,reviewed version,Assumptions!B102,1,not in Custodes,Deprecation charges:  % of Gross,Depreciation charges:  % of Gross,Deprecation charges:  % of Gross,Depreciation charges:  % of Gross,
+financial-model-16,reviewed version,Valuation Summary and Football!C12,1,not in Custodes,"'=""Trading Comps - EV / Reveune ""","'=""Trading Comps - EV / Revenue """,Trading Comps - EV / Reveune ,Trading Comps - EV / Revenue ,
+financial-model-16,reviewed version,Valuation Summary and Football!L32,8,not in Custodes,'=assumptions!#ref!,,#NAME?,,
+financial-model-16,reviewed version,Valuation Summary and Football!L33,8,not in Custodes,'=assumptions!#ref!,,#NAME?,,
+financial-model-16,reviewed version,Valuation Summary and Football!L34,8,not in Custodes,'=assumptions!#ref!,,#NAME?,,
+financial-model-16,reviewed version,Valuation Summary and Football!L35,8,not in Custodes,'=assumptions!#ref!,,#NAME?,,
+financial-model-16,reviewed version,Valuation Summary and Football!L36,8,not in Custodes,'=assumptions!#ref!,,#NAME?,,
+financial-model-16,reviewed version,Valuation Summary and Football!L37,8,not in Custodes,'=assumptions!#ref!,,#NAME?,,
+financial-model-16,reviewed version,Valuation Summary and Football!L41,1,not in Custodes,'=L32*$D$9,,#NAME?,,
+financial-model-16,reviewed version,Valuation Summary and Football!L42,1,not in Custodes,'=L33,,#NAME?,,
+financial-model-16,reviewed version,Valuation Summary and Football!L43,1,not in Custodes,'=L34,,#NAME?,,
+financial-model-16,reviewed version,Valuation Summary and Football!L44,1,not in Custodes,'=L35,,#NAME?,,
+financial-model-16,reviewed version,Valuation Summary and Football!L45,1,not in Custodes,'=L36,,#NAME?,,
+financial-model-16,reviewed version,Valuation Summary and Football!L46,1,not in Custodes,'=L37,,#NAME?,,
+financial-model-16,reviewed version,Valuation Summary and Football!M41,7,not in Custodes,'=M32,,#NAME?,,
+financial-model-16,reviewed version,Valuation Summary and Football!M42,7,not in Custodes,'=M33*$D$9,,#NAME?,,
+financial-model-16,reviewed version,Valuation Summary and Football!M43,7,not in Custodes,'=M34*$D$9,,#NAME?,,
+financial-model-16,reviewed version,Valuation Summary and Football!M44,7,not in Custodes,'=M35*$D$9,,#NAME?,,
+financial-model-16,reviewed version,Valuation Summary and Football!M45,7,not in Custodes,'=M36*$D$9,,#NAME?,,
+financial-model-16,reviewed version,Valuation Summary and Football!M46,7,not in Custodes,'=M37*$D$9,,#NAME?,,
+financial-model-17,reviewed version,Financials!E17,11,not in Custodes,'=E14+E10,'=E25-E21,5790,6746,
+financial-model-17,reviewed version,Financials!I5,2,not in Custodes,52324,51324,52324,51324,
+financial-model-17,reviewed version,Financials!K38,5,not in Custodes,,'=-K39*K35,,-1842.5021531796672,
+financial-model-17,reviewed version,Financials!Q116,1,not in Custodes,"'=IF(J116=0,""NA"",((J116/E116)^(1/5)-1))","'=IF(OR(J116=0,E116=0),""NA"",((J116/E116)^(1/5)-1))",#DIV/0!,NA,
+financial-model-17,reviewed version,Financials!T32,2,not in Custodes,"'=IF(S32=0,""NM"",T32/S32-1)","'=IF(G32=0,""NA"",IF(F32=0,"" "",G32/F32-1))",NM,-1.0075,
+financial-model-18,Custodes,P&L!A13,1,same,Esc. %,,Esc. %,,"18_01, 18_02, 18_03, 18_04, 18_05"
+financial-model-18,Custodes,P&L!J35,2,kept original,"'=IF(J34/J12<0,""NM"",J34/J12)","'=IF(J12<=0,""NM"",J34/J12)",NM,-0.00899561727786774,18_01
+financial-model-18,Custodes,Ratio Analysis!R19,3,kept original,NM,"'=IF(R10<=0,""NM"",R6/R10)",NM,4.53777831837207e-05,18_02
+financial-model-18,reviewed version,P&L!A13,1,in Custodes,Esc. %,,Esc. %,,"18_01, 18_02, 18_03, 18_04, 18_05"
+financial-model-19,Custodes,Trading Comps!E50,3,kept original,'=$E$44/IS!G35,'='Summary Valuation'!$D$6/IS!G35,39.9981339189851,52.62846710963166,19_04
+financial-model-19,Custodes,Trading Comps!E51,3,kept original,'=$E$46/IS!G32,'='Summary Valuation'!$E$6/IS!G32,104.819262129263,140.69856188465903,19_04
+financial-model-19,reviewed version,AUDIT LOG!A1,1,not in Custodes,PROJECT TRANSFORMER — AUDIT LOG ,,PROJECT TRANSFORMER — AUDIT LOG ,,
+financial-model-19,reviewed version,AUDIT LOG!A10,6,not in Custodes,8,,8,,
+financial-model-19,reviewed version,AUDIT LOG!A11,6,not in Custodes,9,,9,,
+financial-model-19,reviewed version,AUDIT LOG!A12,6,not in Custodes,10,,10,,
+financial-model-19,reviewed version,AUDIT LOG!A13,6,not in Custodes,11,,11,,
+financial-model-19,reviewed version,AUDIT LOG!A14,6,not in Custodes,12,,12,,
+financial-model-19,reviewed version,AUDIT LOG!A2,6,not in Custodes,#,,#,,
+financial-model-19,reviewed version,AUDIT LOG!A3,6,not in Custodes,1,,1,,
+financial-model-19,reviewed version,AUDIT LOG!A4,6,not in Custodes,2,,2,,
+financial-model-19,reviewed version,AUDIT LOG!A5,6,not in Custodes,3,,3,,
+financial-model-19,reviewed version,AUDIT LOG!A6,6,not in Custodes,4,,4,,
+financial-model-19,reviewed version,AUDIT LOG!A7,6,not in Custodes,5,,5,,
+financial-model-19,reviewed version,AUDIT LOG!A8,6,not in Custodes,6,,6,,
+financial-model-19,reviewed version,AUDIT LOG!A9,6,not in Custodes,7,,7,,
+financial-model-20,reviewed version,Balance Sheet Schedules!H12,42,not in Custodes,'=H11*H17/12,'='Revenue Driver'!H218*H17,0,54,
+financial-model-20,reviewed version,Ratio Analysis!H25,38,not in Custodes,'='Balance Sheet'!H24-'Balance Sheet'!H9,'='Balance Sheet'!I24-'Balance Sheet'!I9,0,-1244995.8437350001,
+template-01_02,reviewed version,OID_Bond!F14,1,not in Custodes,'=-F9*F16,'=-(F9+F35)*F16,-170.689182065626,459.3108179343741,
+template-01_02,reviewed version,OID_Bond!F21,1,not in Custodes,'=F9,'=F9+$I$9,487.68337733036,-17512.31662266964,
+template-01_02,reviewed version,OID_Bond!F35,1,not in Custodes,'=F31-F22,'=$I$7+$I$9,0,-1800,
+template-01_05,reviewed version,BondAccounting!C34,5,not in Custodes,-113.202675834038,0,-113.202675834038,0,
+template-01_05,reviewed version,BondAccounting!C42,5,not in Custodes,33.9608027502114,0,33.9608027502114,0,
+template-01_05,reviewed version,BondAccounting!C43,5,not in Custodes,33.9608027502114,0,33.9608027502114,0,
+template-01_05,reviewed version,BondAccounting!C47,5,not in Custodes,12000,12480,12000,12480,
+template-01_05,reviewed version,BondAccounting!C49,4,not in Custodes,12000,12480,12000,12480,
+template-01_05,reviewed version,BondAccounting!D41,4,not in Custodes,33.9608027502114,0,33.9608027502114,0,
+template-01_05,reviewed version,BondAccounting!F28,1,not in Custodes,390.000000000001,534,390.000000000001,534,
+template-01_05,reviewed version,BondAccounting!F29,1,not in Custodes,38.0918757850878,-105.908124214911,38.0918757850878,-105.908124214911,
+template-01_05,reviewed version,BondAccounting!F35,1,not in Custodes,12000,12126.9729192836,12000,12126.9729192836,
+template-01_05,reviewed version,BondAccounting!G33,1,not in Custodes,12000,12126.9729192836,12000,12126.9729192836,
+template-01_05,reviewed version,BondAccounting!G52,1,not in Custodes,0,-480,0,-480,
+template-01_05,reviewed version,BondAccounting!G53,1,not in Custodes,0,480,0,480,
+template-01_06,reviewed version,BondAccounting!J9,1,not in Custodes,0,750,0,750,
+template-01_07,reviewed version,BondAccounting!C31,7,not in Custodes,30000,31350,30000,31350,
+template-01_08,reviewed version,BondAccounting!I9,1,not in Custodes,Implied Discount Rate:,,Implied Discount Rate:,,
+template-01_08,reviewed version,BondAccounting!J9,1,not in Custodes,'=IRR(K3:K7),Implied Discount Rate:,0.0446805561900738,Implied Discount Rate:,
+template-01_08,reviewed version,BondAccounting!K9,1,not in Custodes,,'=IRR(K3:K7),,0.04468055619007849,
+template-01_09,Custodes,BondAccounting!F32,1,same,-30000,'=-F31,-30000,-31200,01_09
+template-01_09,Custodes,BondAccounting!F36,1,same,0,'=F31+K6,0,1200,01_09
+template-01_09,reviewed version,BondAccounting!C29,3,not in Custodes,'=C25,,99.0523413550014,,
+template-01_09,reviewed version,BondAccounting!F12,1,not in Custodes,'=-F7*F13-F36*F13,'=F25,111.101304373411,-308.89869562662625,
+template-01_09,reviewed version,BondAccounting!F17,1,not in Custodes,'=F7,'=-F16,-317.432298209745,-30317.432298209642,
+template-01_09,reviewed version,BondAccounting!F29,1,not in Custodes,'=F25,'=K6,-308.898695627506,-30000,
+template-01_09,reviewed version,BondAccounting!F32,1,in Custodes,-30000,'=-F31,-30000,-31200,01_09
+template-01_09,reviewed version,BondAccounting!F36,1,in Custodes,0,'=F29-F32,0,1200,01_09
+template-02_04,reviewed version,DebtWaterfall!A12,1,not in Custodes,Interest Rate,Interest Rate (Quarterly),Interest Rate,Interest Rate (Quarterly),
+template-02_04,reviewed version,DebtWaterfall!A19,1,not in Custodes,Interest Rate,Interest Rate (Quarterly),Interest Rate,Interest Rate (Quarterly),
+template-03_01,Custodes,M&A_Consolidation!B9,1,kept original,,Tax rate,,Tax rate,03_01
+template-03_01,Custodes,M&A_Consolidation!C14,2,same,,'=SUM(C12:C13),,3400,03_01
+template-03_01,reviewed version,M&A_Consolidation!C14,2,in Custodes,,'=SUM(C12:C13),,3400,03_01
+template-03_01,reviewed version,M&A_Consolidation!C30,3,not in Custodes,,'=C28-C29,,390,
+template-03_01,reviewed version,M&A_Consolidation!F31,1,not in Custodes,,'=SUM(C31:E31),,150,
+template-03_03,Custodes,Consolidation!E31,1,kept original,'=D30*(1-C8),'=-D30*(1-C8),43.75,-43.75,03_03
+template-04_03,Custodes,FCF_Calculation!E33,2,same,8.1305,8.441,8.1305,8.441,04_03
+template-04_03,reviewed version,FCF_Calculation!E33,2,in Custodes,8.1305,'=E17*E15,8.1305,8.441,04_03
+template-06_06,Custodes,Revenue_Forecast!C22,1,same,0.144894736842105,0.1433320735823833,0.144894736842105,0.1433320735823833,06_06
+template-06_06,reviewed version,Revenue_Forecast!C22,1,in Custodes,0.144894736842105,0.143332073582383,0.144894736842105,0.143332073582383,06_06
+template-06_08,Custodes,WorkingCapital_Forecast!B17,1,same,FN: Cash flow sign convention for WC changes,Accounts Payable,FN: Cash flow sign convention for WC changes,Accounts Payable,06_08
+template-06_08,reviewed version,WorkingCapital_Forecast!B17,1,in Custodes,FN: Cash flow sign convention for WC changes,Accounts Payable,FN: Cash flow sign convention for WC changes,Accounts Payable,06_08
+template-06_22,Custodes,RevenueBuild!B5,1,same,($ in millions),($ in thousands),($ in millions),($ in thousands),06_22
+template-06_22,reviewed version,RevenueBuild!B5,1,in Custodes,($ in millions),($ in thousands),($ in millions),($ in thousands),06_22
+template-07_02,Custodes,EquityMethod!E22,1,same,'=D10,,6000,,07_02
+template-07_02,Custodes,EquityMethod!F22,2,same,'=SUM(D22:E22),,6000,,07_02
+template-07_02,Custodes,EquityMethod!F23,1,same,,'=SUM(D23:E23),,6000,07_02
+template-07_02,Custodes,EquityMethod!G23,1,same,,'=D45,,3900,07_02
+template-07_02,reviewed version,EquityMethod!E22,1,in Custodes,'=D10,,6000,,07_02
+template-07_02,reviewed version,EquityMethod!F22,2,in Custodes,'=SUM(D22:E22),,6000,,07_02
+template-07_02,reviewed version,EquityMethod!F23,1,in Custodes,,'=SUM(D23:E23),,6000,07_02
+template-07_02,reviewed version,EquityMethod!G23,1,in Custodes,,'=D45,,3900,07_02
+template-07_03,reviewed version,EquityMethod!E20,1,not in Custodes,Changes,Acquisition adjustments,Changes,Acquisition adjustments,
+template-08_01,Custodes,DebtSchedule!C7,1,kept original,'=($J$8*(1+$J$3/2)-C20-C15+C12)/(1-$J$3/2),'=($J$8*(1+$J$3/2)-C20-C15-C12)/(1-$J$3/2),1370.93573264782,1771.96401028278,08_01
+template-08_01,Custodes,DebtSchedule!D7,4,kept original,'=(C7*(1+$J$3/2)-D20-D15+D12)/(1-$J$3/2),'=(C7*(1+$J$3/2)-D20-D15-D12)/(1-$J$3/2),727.759861486509,1559.18048387203,08_01
+template-08_01,reviewed version,DebtSchedule!C11,1,not in Custodes,'=-($J$8+C7)/2*$J$3,'=($J$8+C7)/2*$J$3,-88.5757326478149,99.60401028277634,
+template-08_01,reviewed version,DebtSchedule!C12,1,not in Custodes,'=-($J$9+C8)/2*$J$4,'=($J$9+C8)/2*$J$4,-195,195,
+template-08_01,reviewed version,DebtSchedule!D11,4,not in Custodes,'=-(C7+D7)/2*$J$3,'=(C7+D7)/2*$J$3,-57.7141288386939,91.60647358925726,
+template-08_01,reviewed version,DebtSchedule!D12,4,not in Custodes,'=-(C8+D8)/2*$J$4,'=(C8+D8)/2*$J$4,-198.25,198.25,
+template-09_01,Custodes,DebtSchedule!C8,1,same,55,,55,,09_01
+template-09_01,reviewed version,DebtSchedule!C8,1,in Custodes,55,,55,,09_01
+template-09_02,reviewed version,SharedData!B6,1,not in Custodes,Entry EBITDA,Year 1 EBITDA,Entry EBITDA,Year 1 EBITDA,
+template-11_03,Custodes,MergerPremium!F35,1,same,,Starting Rate:,,Starting Rate:,11_03
+template-11_03,reviewed version,MergerPremium!F35,1,in Custodes,,Starting Rate:,,Starting Rate:,11_03
+template-13_03,Custodes,FinancialNormalization!D32,1,same,'=D12-0.21*25,'=D12+0.21*25,17.75,28.25,13_03
+template-13_03,reviewed version,FinancialNormalization!D32,1,in Custodes,'=D12-0.21*25,'=D12+0.21*25,17.75,28.25,13_03
+template-13_04,Custodes,Normalize_Adjustments!E36,1,same,,0.35,,0.35,13_04
+template-13_04,reviewed version,Normalize_Adjustments!E36,1,in Custodes,,0.35,,0.35,13_04
+template-13_05,Custodes,Normalize!B29,1,kept original,Q3 2024: Operating Expenses excludes $18 insurance settlement gain,Q3 2024: Operating Expenses includes $18 insurance settlement gain,Q3 2024: Operating Expenses excludes $18 insurance settlement gain,Q3 2024: Operating Expenses includes $18 insurance settlement gain,13_05
+template-13_06,Custodes,FinancialNormalization!J42,1,same,,'=G42,,0.0944316436251921,13_06
+template-13_06,Custodes,FinancialNormalization!J44,1,same,,'=G44,,0.165570885999925,13_06
+template-13_06,reviewed version,FinancialNormalization!J42,1,in Custodes,,'=G42,,0.09443164362519207,13_06
+template-13_06,reviewed version,FinancialNormalization!J44,1,in Custodes,,'=G44,,0.16557088599992467,13_06
+template-13_07,Custodes,Normalization!B33,1,same,,• Statutory tax rate for adjustment tax effects: 25%,,• Statutory tax rate for adjustment tax effects: 25%,13_07
+template-13_07,reviewed version,Normalization!B33,1,in Custodes,,• Statutory tax rate for adjustment tax effects: 25%,,• Statutory tax rate for adjustment tax effects: 25%,13_07
+template-14_01,reviewed version,DCF_Analysis!C32,1,not in Custodes,'=C23*(1-C19)+C24*(1-C19)-C26-C27-C28-(C23*(1-C19)+C24*(1-C19))*C29,'=D60,2489018,2452466.15,
+template-14_05,Custodes,NOI_Projection!J35,1,kept original,'=C28,'=-C28,785000,-785000,14_05
+template-14_05,Custodes,NOI_Projection!K35,1,kept original,'=C29,'=-C29,920000,-920000,14_05
+template-14_05,Custodes,NOI_Projection!L35,1,kept original,'=C30,'=-C30,145000,-145000,14_05
+template-14_05,Custodes,NOI_Projection!M35,1,kept original,'=I35*C18,'=-I35*C18,194185.2,-194185.2,14_05
+template-14_05,Custodes,NOI_Projection!M36,1,kept original,'=I36*C18,'=-I36*C18,199466.167,-199466.167,14_05
+template-14_05,Custodes,NOI_Projection!M37,1,kept original,'=I37*C18,'=-I37*C18,204891.0302575,-204891.0302575,14_05
+template-14_05,Custodes,NOI_Projection!M38,1,kept original,'=I38*C18,'=-I38*C18,210463.716987044,-210463.716987044,14_05
+template-14_05,Custodes,NOI_Projection!M39,1,kept original,'=I39*C18,'=-I39*C18,216188.261728093,-216188.261728093,14_05
+template-14_07,Custodes,RentRoll!B16,4,same,FN: Express deductions as negative values,Vacant Units,FN: Express deductions as negative values,Vacant Units,14_07
+template-14_07,reviewed version,RentRoll!D16,3,in Custodes,3,4,3,4,14_07
+template-16_01,reviewed version,DirectCap!C42,1,not in Custodes,'=(D23-D40)/($C$5*$C$6*12),'=D42/D23,2.0747927328844,0.6342461158161804,
+template-16_06,Custodes,Valuation!D23,1,same,'=SUM(C23:C26),'=SUM(D19:D22),3.11627952867669,1048642,16_06
+template-16_06,reviewed version,RentRoll!G10,1,not in Custodes,2.99,'=F10/D10,2.99,3.0508474576271185,
+template-16_06,reviewed version,RentRoll!G8,1,not in Custodes,3.17,'=F8/D8,3.17,3.3173076923076925,
+template-16_06,reviewed version,RentRoll!L8,1,not in Custodes,4,'=C8-J8,4,3,
+template-16_06,reviewed version,Valuation!D23,1,in Custodes,'=SUM(C23:C26),'=SUM(D19:D22),3.11627952867669,1048642,16_06
+template-16_09,reviewed version,Occupancy_Data!A6,1,not in Custodes,"Amt / SQFT: Market = 225,000 SQFT; Leased = 210,000 SQFT;",,"Amt / SQFT: Market = 225,000 SQFT; Leased = 210,000 SQFT;",,
+template-16_09,reviewed version,Occupancy_Data!B12,1,not in Custodes,175,'=SUM(B8:B11),175,180,
+template-16_09,reviewed version,Occupancy_Data!C12,1,not in Custodes,1286,'=D12/B12,1286,1250,
+template-16_09,reviewed version,Occupancy_Data!E12,1,not in Custodes,4183.33,'=M12/(B12*12),4183.33,4025,
+template-16_09,reviewed version,Occupancy_Data!G12,1,not in Custodes,4136,'=P12/(I12*12),4136,3994.3488372093025,
+template-16_09,reviewed version,Occupancy_Data!Q8,4,not in Custodes,'=I8*G8*12,'=I8*G8*12-P8,2125440,0,
+template-16_09,reviewed version,Valuation!C4,1,not in Custodes,175,'=Occupancy_Data!B12,175,180,
+template-16_09,reviewed version,Valuation!C5,1,not in Custodes,1286,'=Occupancy_Data!C12,1286,1250,
+template-16_10,reviewed version,DCF!G41,1,not in Custodes,,Margin,,Margin,
+template-16_10,reviewed version,DCF!I12,1,not in Custodes,,Use 0 for stabilized pro forma (actual vacancy is for current state; general vacancy at row 25 applies to stabilized),,Use 0 for stabilized pro forma (actual vacancy is for current state; general vacancy at row 25 applies to stabilized),
