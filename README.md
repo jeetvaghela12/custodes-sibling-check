@@ -14,7 +14,7 @@ The 100 debugging tasks are made from 10 workbooks. Each task has a different se
 |---|---|
 | Pairs of tasks with the same workbook and the same prompt | 204 |
 | Pairs that want different answers for the same cell | 146 (72%) |
-| Pairs where each grader rejects the other task's answer | 127 |
+| Of these 146, pairs where each grader rejects the other task's answer | 127 |
 
 ### 2. The right fix is usually already there
 
